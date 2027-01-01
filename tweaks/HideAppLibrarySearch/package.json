@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.applibrarysearch",
+  "name": "Hide App Library Search",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "App Library",
+  "description": "Hides the search field in App Library.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide App Library Search",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

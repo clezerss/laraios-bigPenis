@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.notificationicon",
+  "name": "Hide Notification Icon",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Notifications",
+  "description": "Hides icon on notification content.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Notification Icon",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

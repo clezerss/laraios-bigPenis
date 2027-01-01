@@ -1,0 +1,20 @@
+{
+  "id": "com.aura.hook.noscreenshotpreview",
+  "name": "No Screenshot Preview",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "System",
+  "description": "Dismisses screenshot preview by hiding its container via hook (best-effort).",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable No Screenshot Preview",
+      "kind": "switch",
+      "default": false
+    },
+    {
+      "kind": "note",
+      "title": "Best-effort. If it causes issues, disable it."
+    }
+  ]
+}

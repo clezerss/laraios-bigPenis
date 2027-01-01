@@ -1,0 +1,25 @@
+{
+  "id": "com.aura.alpha.notifications",
+  "name": "Notification Opacity",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Notifications",
+  "description": "Adjust opacity of notification platter views.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Notification Opacity",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "key": "alpha",
+      "title": "Opacity (%)",
+      "kind": "slider",
+      "default": 100,
+      "min": 0,
+      "max": 100,
+      "step": 5
+    }
+  ]
+}

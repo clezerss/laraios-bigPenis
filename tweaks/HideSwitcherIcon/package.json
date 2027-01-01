@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.switchericon",
+  "name": "Hide Switcher Icon",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "System",
+  "description": "Hides app icon in app switcher header.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Switcher Icon",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

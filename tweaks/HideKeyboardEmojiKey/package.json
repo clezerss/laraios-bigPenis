@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.keyboardemojikey",
+  "name": "Hide Keyboard Emoji Key",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Keyboard",
+  "description": "Hides the emoji/globe key on keyboard.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Keyboard Emoji Key",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

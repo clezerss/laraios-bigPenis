@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.lockscreenfootnote",
+  "name": "Hide Lock Screen Footnote",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Lock Screen",
+  "description": "Hides footnote/call-to-action text on lock screen.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Lock Screen Footnote",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

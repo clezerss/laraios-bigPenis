@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hidesignalbars",
+  "name": "Hide Signal Bars",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Status Bar",
+  "description": "Hides cellular signal bars view.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Signal Bars",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

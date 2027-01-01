@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.statusbardate",
+  "name": "Hide Status Bar Date",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Status Bar",
+  "description": "Hides date item in status bar (iPad).",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Status Bar Date",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hiderotationlockicon",
+  "name": "Hide Rotation Lock Icon",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Status Bar",
+  "description": "Hides rotation lock indicator.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Rotation Lock Icon",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

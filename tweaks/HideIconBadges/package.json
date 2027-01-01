@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hidebadges",
+  "name": "Hide Icon Badges",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Icons",
+  "description": "Hides notification badges on app icons.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Icon Badges",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

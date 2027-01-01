@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.nohometoday",
+  "name": "No Today View Gesture",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Home Screen",
+  "description": "Disables the Today view / widgets page gesture on home screen (best-effort).",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable No Today View Gesture",
+      "kind": "switch",
+      "default": false
+    }
+  ]
+}

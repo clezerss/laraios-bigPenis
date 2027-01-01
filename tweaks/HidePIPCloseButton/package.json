@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.pipclosebutton",
+  "name": "Hide PIP Close Button",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "System",
+  "description": "Hides Picture-in-Picture close button.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide PIP Close Button",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

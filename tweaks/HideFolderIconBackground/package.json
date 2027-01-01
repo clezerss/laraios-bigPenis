@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hidefoldericonbg",
+  "name": "Hide Folder Icon Background",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Folders",
+  "description": "Hides the mini-grid background behind folder icons.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Folder Icon Background",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

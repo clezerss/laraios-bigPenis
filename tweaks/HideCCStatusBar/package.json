@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.ccstatusbar",
+  "name": "Hide CC Status Bar",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Control Center",
+  "description": "Hides status bar shown in Control Center.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide CC Status Bar",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

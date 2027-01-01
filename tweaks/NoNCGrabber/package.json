@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hook.nonotificationcentergrab",
+  "name": "No NC Grabber",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Notifications",
+  "description": "Hides notification center grabber.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable No NC Grabber",
+      "kind": "switch",
+      "default": false
+    }
+  ]
+}

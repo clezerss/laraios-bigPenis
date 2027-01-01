@@ -1,0 +1,25 @@
+{
+  "id": "com.aura.alpha.contextmenu",
+  "name": "Context Menu Opacity",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "System",
+  "description": "Adjust opacity of context menu platter.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Context Menu Opacity",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "key": "alpha",
+      "title": "Opacity (%)",
+      "kind": "slider",
+      "default": 100,
+      "min": 0,
+      "max": 100,
+      "step": 5
+    }
+  ]
+}

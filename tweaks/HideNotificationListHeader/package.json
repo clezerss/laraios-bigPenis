@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.notificationlistheader",
+  "name": "Hide Notification List Header",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Notifications",
+  "description": "Hides notification list section header.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Notification List Header",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

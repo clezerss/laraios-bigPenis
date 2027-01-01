@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.iconbetadot",
+  "name": "Hide Icon Beta Dot",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Icons",
+  "description": "Hides beta/testflight dot on icons.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Icon Beta Dot",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

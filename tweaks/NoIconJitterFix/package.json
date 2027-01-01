@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hook.noiconjitter",
+  "name": "No Icon Jitter Fix",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Icons",
+  "description": "Reduces icon jitter by disabling wobble transform (best-effort).",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable No Icon Jitter Fix",
+      "kind": "switch",
+      "default": false
+    }
+  ]
+}

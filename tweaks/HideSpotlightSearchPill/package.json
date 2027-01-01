@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.spotlightsearchpill",
+  "name": "Hide Spotlight Search Pill",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Home Screen",
+  "description": "Hides the Spotlight search pill button.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Spotlight Search Pill",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

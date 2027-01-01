@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hideiconlabels",
+  "name": "Hide Icon Labels (View)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Icons",
+  "description": "Hides icon label views on the home screen.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Icon Labels (View)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

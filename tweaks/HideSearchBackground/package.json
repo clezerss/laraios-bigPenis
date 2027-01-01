@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hidesearchbackground",
+  "name": "Hide Search Background",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Home Screen",
+  "description": "Hides the Spotlight/search background view.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Search Background",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

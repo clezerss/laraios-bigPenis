@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hidelocationicon",
+  "name": "Hide Location Arrow",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Status Bar",
+  "description": "Hides location arrow indicator.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Location Arrow",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

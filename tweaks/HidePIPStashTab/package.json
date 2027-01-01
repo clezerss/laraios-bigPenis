@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.pipstashtab",
+  "name": "Hide PIP Stash Tab",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "System",
+  "description": "Hides Picture-in-Picture stash tab.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide PIP Stash Tab",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

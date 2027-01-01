@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hidetablechevrons",
+  "name": "Hide Table Chevrons",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "System",
+  "description": "Hides disclosure chevrons in table views.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Table Chevrons",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

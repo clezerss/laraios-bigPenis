@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hidelockscreendate",
+  "name": "Hide Lock Screen Date Label",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Lock Screen",
+  "description": "Hides the date label on the lock screen.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Lock Screen Date Label",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

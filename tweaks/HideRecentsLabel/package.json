@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.recentappslabel",
+  "name": "Hide Recents Label",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Dock",
+  "description": "Hides 'Recent' label near dock recents.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Recents Label",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

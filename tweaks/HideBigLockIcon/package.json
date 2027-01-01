@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.lockiconbig",
+  "name": "Hide Big Lock Icon",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Lock Screen",
+  "description": "Hides big lock icon on lock screen.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Big Lock Icon",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

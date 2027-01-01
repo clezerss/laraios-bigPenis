@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.controlcenterbackground",
+  "name": "Hide Control Center Background",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Control Center",
+  "description": "Hides Control Center module background blur.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Control Center Background",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

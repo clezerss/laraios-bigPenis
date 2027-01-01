@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.statusbarbatterypercent",
+  "name": "Hide Status Bar Battery Percent",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Status Bar",
+  "description": "Hides battery percent label in status bar.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Status Bar Battery Percent",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

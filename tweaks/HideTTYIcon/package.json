@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hidetticon",
+  "name": "Hide TTY Icon",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Status Bar",
+  "description": "Hides TTY indicator.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide TTY Icon",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

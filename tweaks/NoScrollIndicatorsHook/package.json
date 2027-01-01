@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hook.noscrollindicators",
+  "name": "No Scroll Indicators Hook",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "System",
+  "description": "Hides scroll indicators via hook.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable No Scroll Indicators Hook",
+      "kind": "switch",
+      "default": false
+    }
+  ]
+}

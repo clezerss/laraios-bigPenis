@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hidehotspoticon",
+  "name": "Hide Hotspot Icon",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Status Bar",
+  "description": "Hides personal hotspot indicator.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Hotspot Icon",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

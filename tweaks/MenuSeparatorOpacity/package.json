@@ -1,0 +1,25 @@
+{
+  "id": "com.aura.alpha.menuseparators",
+  "name": "Menu Separator Opacity",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "System",
+  "description": "Adjust opacity of context menu separators.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Menu Separator Opacity",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "key": "alpha",
+      "title": "Opacity (%)",
+      "kind": "slider",
+      "default": 100,
+      "min": 0,
+      "max": 100,
+      "step": 5
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hidecarplayicon",
+  "name": "Hide CarPlay Icon",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Status Bar",
+  "description": "Hides CarPlay indicator.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide CarPlay Icon",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

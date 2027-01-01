@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.statusbardebug",
+  "name": "Hide Status Bar Debug Text",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Status Bar",
+  "description": "Hides debug text views in status bar.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Status Bar Debug Text",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

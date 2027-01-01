@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.foldericonblur",
+  "name": "Hide Folder Icon Blur",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Folders",
+  "description": "Hides folder icon blur layer.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Folder Icon Blur",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

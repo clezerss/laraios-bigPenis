@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.homepull",
+  "name": "Hide Home Screen Pull Down",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Home Screen",
+  "description": "Hides Spotlight pull-down search pill indicator.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Home Screen Pull Down",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

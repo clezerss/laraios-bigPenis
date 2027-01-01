@@ -1,0 +1,25 @@
+{
+  "id": "com.aura.alpha.wallpaper",
+  "name": "Wallpaper Dim Layer",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Home Screen",
+  "description": "Adjust opacity of wallpaper dimming views (where present).",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Wallpaper Dim Layer",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "key": "alpha",
+      "title": "Opacity (%)",
+      "kind": "slider",
+      "default": 100,
+      "min": 0,
+      "max": 100,
+      "step": 5
+    }
+  ]
+}

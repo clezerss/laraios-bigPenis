@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hidealarmicon",
+  "name": "Hide Alarm Icon",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Status Bar",
+  "description": "Hides alarm clock icon in status bar.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Alarm Icon",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

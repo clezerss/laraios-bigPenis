@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.navigationbarhairline",
+  "name": "Hide Navigation Bar Hairline",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "System",
+  "description": "Hides the thin hairline under navigation bars.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Navigation Bar Hairline",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

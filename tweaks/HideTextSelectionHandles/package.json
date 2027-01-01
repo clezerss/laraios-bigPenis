@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.textselectionhandles",
+  "name": "Hide Text Selection Handles",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "System",
+  "description": "Hides text selection handle views.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Text Selection Handles",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

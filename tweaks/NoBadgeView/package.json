@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hook.noiconbadgeview",
+  "name": "No Badge View",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Icons",
+  "description": "Forces badge views hidden when created (best-effort).",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable No Badge View",
+      "kind": "switch",
+      "default": false
+    }
+  ]
+}

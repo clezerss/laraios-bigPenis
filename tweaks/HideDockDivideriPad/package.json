@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.dockdivideripad",
+  "name": "Hide Dock Divider iPad",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Dock",
+  "description": "Hides the divider between recent and fixed dock apps (iPad).",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Dock Divider iPad",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

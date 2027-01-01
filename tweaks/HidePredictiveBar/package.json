@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.keyboardpredictive",
+  "name": "Hide Predictive Bar",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Keyboard",
+  "description": "Hides predictive text bar background.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Predictive Bar",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

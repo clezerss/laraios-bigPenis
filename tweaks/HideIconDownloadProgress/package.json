@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.icondownloadprogress",
+  "name": "Hide Icon Download Progress",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Icons",
+  "description": "Hides app download/install progress overlay.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Icon Download Progress",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

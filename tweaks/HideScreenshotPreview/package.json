@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.screenshotpreview",
+  "name": "Hide Screenshot Preview",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "System",
+  "description": "Hides the screenshot floating preview thumbnail.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Screenshot Preview",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

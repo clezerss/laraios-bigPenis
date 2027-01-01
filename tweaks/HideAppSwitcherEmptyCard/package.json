@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.extracard",
+  "name": "Hide App Switcher Empty Card",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "System",
+  "description": "Hides empty switcher card backgrounds.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide App Switcher Empty Card",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

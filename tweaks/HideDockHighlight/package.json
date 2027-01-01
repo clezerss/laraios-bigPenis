@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.dockhighlight",
+  "name": "Hide Dock Highlight",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Dock",
+  "description": "Hides dock highlight/selection views.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Dock Highlight",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

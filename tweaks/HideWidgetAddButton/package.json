@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.widgetaddbutton",
+  "name": "Hide Widget Add Button",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Widgets",
+  "description": "Hides the add-widget button in jiggle mode.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Widget Add Button",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hidetablabels",
+  "name": "Hide Tab Bar Labels",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "System",
+  "description": "Hides labels in tab bars (where applicable).",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Tab Bar Labels",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

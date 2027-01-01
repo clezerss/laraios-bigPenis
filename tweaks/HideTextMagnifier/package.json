@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.magnifier",
+  "name": "Hide Text Magnifier",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "System",
+  "description": "Hides text magnifier loupe.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Text Magnifier",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

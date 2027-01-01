@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hook.notabbarlabels",
+  "name": "No Tab Bar Labels Hook",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "System",
+  "description": "Hides tab bar button labels via hook.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable No Tab Bar Labels Hook",
+      "kind": "switch",
+      "default": false
+    }
+  ]
+}

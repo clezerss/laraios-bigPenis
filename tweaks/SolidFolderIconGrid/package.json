@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.solidfoldericons",
+  "name": "Solid Folder Icon Grid",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Folders",
+  "description": "Forces folder icon grid to be fully opaque.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Solid Folder Icon Grid",
+      "kind": "switch",
+      "default": false
+    }
+  ]
+}

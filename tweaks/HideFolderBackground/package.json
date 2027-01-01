@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hidefolderbg",
+  "name": "Hide Folder Background",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Folders",
+  "description": "Hides the folder background blur/view when a folder is open.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Folder Background",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.switchertitle",
+  "name": "Hide Switcher Title",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "System",
+  "description": "Hides app title in app switcher header.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Switcher Title",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

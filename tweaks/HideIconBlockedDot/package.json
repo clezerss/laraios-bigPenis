@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.iconblockeddot",
+  "name": "Hide Icon Blocked Dot",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Icons",
+  "description": "Hides blocked app dot indicator.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Icon Blocked Dot",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

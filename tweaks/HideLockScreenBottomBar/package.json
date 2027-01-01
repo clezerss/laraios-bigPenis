@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hidelockscreenbottombar",
+  "name": "Hide Lock Screen Bottom Bar",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Lock Screen",
+  "description": "Hides quick action area background on lock screen.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Lock Screen Bottom Bar",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

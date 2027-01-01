@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hidechargingbolt",
+  "name": "Hide Charging Bolt",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Lock Screen",
+  "description": "Hides the charging bolt overlay on battery view.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Charging Bolt",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

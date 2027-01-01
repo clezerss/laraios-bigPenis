@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.notificationappname",
+  "name": "Hide Notification App Name",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Notifications",
+  "description": "Hides app name label on notifications.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Notification App Name",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

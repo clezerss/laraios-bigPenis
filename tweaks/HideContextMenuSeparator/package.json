@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.contextmenuseparator",
+  "name": "Hide Context Menu Separator",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "System",
+  "description": "Hides separators in context menus.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Context Menu Separator",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

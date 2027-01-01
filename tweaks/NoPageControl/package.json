@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hook.nopagecontrol",
+  "name": "No Page Control",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Home Screen",
+  "description": "Forces page control hidden via setter hook.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable No Page Control",
+      "kind": "switch",
+      "default": false
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.tabbarseparator",
+  "name": "Hide Tab Bar Separator",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "System",
+  "description": "Hides the separator line above tab bars.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Tab Bar Separator",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hook.noswitcherlabels",
+  "name": "No Switcher Labels Hook",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "System",
+  "description": "Hides switcher title labels via hook.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable No Switcher Labels Hook",
+      "kind": "switch",
+      "default": false
+    }
+  ]
+}

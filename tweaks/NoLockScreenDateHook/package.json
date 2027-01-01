@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hook.nolockscreendate",
+  "name": "No Lock Screen Date Hook",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Lock Screen",
+  "description": "Hides lock screen date via hook.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable No Lock Screen Date Hook",
+      "kind": "switch",
+      "default": false
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.floatingdockbg",
+  "name": "Hide Floating Dock BG",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Dock",
+  "description": "Hides floating dock background view.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Floating Dock BG",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

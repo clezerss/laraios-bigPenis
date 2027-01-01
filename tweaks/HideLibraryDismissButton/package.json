@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.librarydismissbutton",
+  "name": "Hide Library Dismiss Button",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "App Library",
+  "description": "Hides App Library dismiss/pill button.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Library Dismiss Button",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

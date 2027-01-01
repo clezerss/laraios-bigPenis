@@ -1,0 +1,25 @@
+{
+  "id": "com.aura.alpha.searchpill",
+  "name": "Search Pill Opacity",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Home Screen",
+  "description": "Adjust opacity of home search pill.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Search Pill Opacity",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "key": "alpha",
+      "title": "Opacity (%)",
+      "kind": "slider",
+      "default": 100,
+      "min": 0,
+      "max": 100,
+      "step": 5
+    }
+  ]
+}

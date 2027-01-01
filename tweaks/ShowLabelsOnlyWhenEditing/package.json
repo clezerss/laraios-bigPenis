@@ -1,0 +1,20 @@
+{
+  "id": "com.aura.nolabelsonlyediting",
+  "name": "Show Labels Only When Editing",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Icons",
+  "description": "Hides labels normally but shows them in jiggle/edit mode (best-effort).",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Show Labels Only When Editing",
+      "kind": "switch",
+      "default": false
+    },
+    {
+      "kind": "note",
+      "title": "Best-effort depending on iOS version."
+    }
+  ]
+}

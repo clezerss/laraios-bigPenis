@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hidewifiicon",
+  "name": "Hide Wi-Fi Icon",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Status Bar",
+  "description": "Hides Wi-Fi signal icon view.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Wi-Fi Icon",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

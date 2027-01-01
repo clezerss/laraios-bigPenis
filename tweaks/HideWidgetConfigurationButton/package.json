@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.widgetconfigurationbutton",
+  "name": "Hide Widget Configuration Button",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Widgets",
+  "description": "Hides widget configuration/edit button overlay.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Widget Configuration Button",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

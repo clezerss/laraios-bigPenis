@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.grabberbar",
+  "name": "Hide Grabber Bar",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "System",
+  "description": "Hides generic grabber bars.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Grabber Bar",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.swipeup",
+  "name": "Hide Swipe Up Hint",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Lock Screen",
+  "description": "Hides swipe up / unlock hint text.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Swipe Up Hint",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

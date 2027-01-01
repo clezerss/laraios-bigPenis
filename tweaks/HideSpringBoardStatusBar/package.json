@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.springboardstatusbar",
+  "name": "Hide SpringBoard Status Bar",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Status Bar",
+  "description": "Hides the whole status bar foreground view.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide SpringBoard Status Bar",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

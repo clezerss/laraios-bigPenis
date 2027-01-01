@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.legaltext",
+  "name": "Hide Legal/Regulatory Text",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "System",
+  "description": "Hides legal/regulatory text views where present.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Legal/Regulatory Text",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

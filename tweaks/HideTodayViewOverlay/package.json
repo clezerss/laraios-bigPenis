@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.todayviewoverlay",
+  "name": "Hide Today View Overlay",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Widgets",
+  "description": "Hides Today view side overlay.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Today View Overlay",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

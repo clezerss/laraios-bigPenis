@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.batterybody",
+  "name": "Hide Battery Body Outline",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Status Bar",
+  "description": "Hides battery body outline view.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Battery Body Outline",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

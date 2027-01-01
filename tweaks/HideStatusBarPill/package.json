@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.statusbarpill",
+  "name": "Hide Status Bar Pill",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Status Bar",
+  "description": "Hides the status bar pill/background pill.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Status Bar Pill",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

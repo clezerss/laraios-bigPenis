@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.bannergrabber",
+  "name": "Hide Banner Grabber",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Notifications",
+  "description": "Hides the grabber on notification banners.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Banner Grabber",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

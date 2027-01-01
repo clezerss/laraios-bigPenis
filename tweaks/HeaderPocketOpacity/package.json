@@ -1,0 +1,25 @@
+{
+  "id": "com.aura.alpha.headerPocket",
+  "name": "Header Pocket Opacity",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Control Center",
+  "description": "Adjust opacity of header pocket view.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Header Pocket Opacity",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "key": "alpha",
+      "title": "Opacity (%)",
+      "kind": "slider",
+      "default": 100,
+      "min": 0,
+      "max": 100,
+      "step": 5
+    }
+  ]
+}

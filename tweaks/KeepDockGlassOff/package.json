@@ -1,0 +1,20 @@
+{
+  "id": "com.aura.hook.keepdockglassoff",
+  "name": "Keep Dock Glass Off",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Dock",
+  "description": "Prevents dock glass from being re-applied.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Keep Dock Glass Off",
+      "kind": "switch",
+      "default": false
+    },
+    {
+      "kind": "note",
+      "title": "Use with care; pair with Clear Dock Background."
+    }
+  ]
+}

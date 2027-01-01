@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.sblegibility",
+  "name": "Hide Icon Legibility Shadow",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Icons",
+  "description": "Hides icon label legibility shadow views.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Icon Legibility Shadow",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

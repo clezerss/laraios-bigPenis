@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.tablesectionlines",
+  "name": "Hide Table Section Lines",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "System",
+  "description": "Hides separator lines in grouped tables.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Table Section Lines",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

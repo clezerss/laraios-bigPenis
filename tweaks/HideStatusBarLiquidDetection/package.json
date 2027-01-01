@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.statusbarliquiddetection",
+  "name": "Hide Status Bar Liquid Detection",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Status Bar",
+  "description": "Hides liquid detection warning icon.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Status Bar Liquid Detection",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

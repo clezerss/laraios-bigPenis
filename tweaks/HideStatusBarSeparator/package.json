@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.statusbarseparator",
+  "name": "Hide Status Bar Separator",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Status Bar",
+  "description": "Hides status bar item separators.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Status Bar Separator",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

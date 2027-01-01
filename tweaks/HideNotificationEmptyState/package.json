@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.ncempty",
+  "name": "Hide Notification Empty State",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Notifications",
+  "description": "Hides empty notification state label.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Notification Empty State",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.dockappname",
+  "name": "Hide Dock App Names",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Dock",
+  "description": "Hides app names shown in dock (best-effort).",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Dock App Names",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

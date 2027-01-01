@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hideairplayicon",
+  "name": "Hide AirPlay Icon",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Status Bar",
+  "description": "Hides AirPlay indicator.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide AirPlay Icon",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

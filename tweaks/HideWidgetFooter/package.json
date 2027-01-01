@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hidewidgetfooter",
+  "name": "Hide Widget Footer",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Widgets",
+  "description": "Hides the footer text under widget stacks.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Widget Footer",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

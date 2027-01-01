@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hide.statusbarforegroundipad",
+  "name": "Hide iPad Status Bar Foreground",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Status Bar",
+  "description": "Hides status bar foreground on iPad layouts.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide iPad Status Bar Foreground",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

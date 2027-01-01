@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hiderecordingicon",
+  "name": "Hide Recording Indicator",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Status Bar",
+  "description": "Hides screen/call recording indicator dot.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Recording Indicator",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

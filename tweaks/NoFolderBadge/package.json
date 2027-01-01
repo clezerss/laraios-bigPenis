@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hook.nofolderbadge",
+  "name": "No Folder Badge",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Folders",
+  "description": "Hides badge count on folder icons by returning zero.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable No Folder Badge",
+      "kind": "switch",
+      "default": false
+    }
+  ]
+}

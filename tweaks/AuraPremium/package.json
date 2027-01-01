@@ -1,0 +1,22 @@
+{
+  "id": "com.aura.premium",
+  "name": "Aura Premium",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Premium",
+  "description": "All-in-one premium SpringBoard polish: dock, folders, icons, dots, home bar, badges and more. Safe, lightweight, persists after closing jinsb (until respring).",
+  "prefs": [
+    { "key": "clearDockBg", "title": "Clear dock background", "kind": "switch", "default": true },
+    { "key": "clearDockShadow", "title": "Hide dock shadow", "kind": "switch", "default": true },
+    { "key": "hidePageDots", "title": "Hide page dots", "kind": "switch", "default": true },
+    { "key": "hideIconLabels", "title": "Hide icon labels", "kind": "switch", "default": false },
+    { "key": "labelAlpha", "title": "Icon label opacity (%)", "kind": "slider", "default": 100, "min": 0, "max": 100, "step": 5 },
+    { "key": "hideHomeBar", "title": "Hide home bar", "kind": "switch", "default": false },
+    { "key": "clearFolderBg", "title": "Clear folder background", "kind": "switch", "default": true },
+    { "key": "hideFolderTitle", "title": "Hide folder title", "kind": "switch", "default": false },
+    { "key": "hideBadges", "title": "Hide notification badges", "kind": "switch", "default": false },
+    { "key": "hideWidgetFooter", "title": "Hide widget footer text", "kind": "switch", "default": true },
+    { "key": "opaqueFolders", "title": "Make folder icons solid", "kind": "switch", "default": false },
+    { "kind": "note", "title": "Changes apply live. Tweaks keep running after jinsb is closed until a respring (jinsb default behavior)." }
+  ]
+}

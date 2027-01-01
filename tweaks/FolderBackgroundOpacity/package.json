@@ -1,0 +1,25 @@
+{
+  "id": "com.aura.alpha.folderbg",
+  "name": "Folder Background Opacity",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Folders",
+  "description": "Adjust opacity of the open folder background.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Folder Background Opacity",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "key": "alpha",
+      "title": "Opacity (%)",
+      "kind": "slider",
+      "default": 80,
+      "min": 0,
+      "max": 100,
+      "step": 5
+    }
+  ]
+}
