@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.catpawisland",
+  "name": "CatPaw Island",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Premium",
+  "description": "Premium animation: when you tap an app, a cat paw comes out of the Dynamic Island, grabs the app and pulls it up, then the app opens.",
+  "prefs": [
+    { "key": "enabled", "title": "Enable Cat Paw animation", "kind": "switch", "default": true },
+    { "key": "speed", "title": "Animation speed (ms)", "kind": "slider", "default": 650, "min": 300, "max": 1200, "step": 50 },
+    { "key": "pawSize", "title": "Paw size", "kind": "slider", "default": 64, "min": 44, "max": 96, "step": 2 },
+    { "key": "showIsland", "title": "Show island pill during animation", "kind": "switch", "default": true },
+    { "key": "delayLaunch", "title": "Open app after animation", "kind": "switch", "default": true },
+    { "kind": "note", "title": "Stylized paw animation (pad + toes) made with native views. No heavy hooks, no blocks. If an app fails to open, turn off 'Open app after animation'." }
+  ]
+}

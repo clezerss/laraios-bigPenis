@@ -1,0 +1,97 @@
+{
+ "id": "com.aura.dynamicnotch",
+ "name": "DynamicNotch",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Dynamic Island-style pill for all iPhones (including notch models). Shows app launch/name pulse and adapts size by device. Premium settings.",
+ "section": "Premium",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable DynamicNotch",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "key": "preset",
+   "title": "Device preset",
+   "kind": "choice",
+   "default": "Auto",
+   "options": [
+    "Auto",
+    "Notch (iPhone X-14)",
+    "Dynamic Island (15+ Pro)",
+    "Small iPhone",
+    "Large iPhone"
+   ]
+  },
+  {
+   "key": "width",
+   "title": "Pill width",
+   "kind": "slider",
+   "default": 126,
+   "min": 80,
+   "max": 220,
+   "step": 2
+  },
+  {
+   "key": "height",
+   "title": "Pill height",
+   "kind": "slider",
+   "default": 36,
+   "min": 24,
+   "max": 60,
+   "step": 1
+  },
+  {
+   "key": "top",
+   "title": "Top offset",
+   "kind": "slider",
+   "default": 10,
+   "min": 0,
+   "max": 60,
+   "step": 1
+  },
+  {
+   "key": "corner",
+   "title": "Corner radius",
+   "kind": "slider",
+   "default": 18,
+   "min": 8,
+   "max": 30,
+   "step": 1
+  },
+  {
+   "key": "opacity",
+   "title": "Pill opacity (%)",
+   "kind": "slider",
+   "default": 96,
+   "min": 40,
+   "max": 100,
+   "step": 1
+  },
+  {
+   "key": "showName",
+   "title": "Show app name on launch",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "key": "expandOnLaunch",
+   "title": "Expand on app launch",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "key": "autoHide",
+   "title": "Hide when no activity",
+   "kind": "switch",
+   "default": false
+  },
+  {
+   "kind": "note",
+   "title": "Best-effort Dynamic Island for all iPhones. Uses safe UIView overlay in SpringBoard. Respring to fully reset if needed."
+  }
+ ],
+ "script": "// DynamicNotch - Dynamic Island style pill overlay for all iPhones (best-effort).\n// Safe: UIView overlay, lightweight hooks, no blocks, no per-frame heavy work.\nlog(\"DynamicNotch loading on\", device.model, \"iOS\", device.system);\n\nlet on = true;\nlet pill = null;\nlet label = null;\nlet containerWindow = null;\nlet hideTimer = null;\nlet currentW = 126;\nlet currentH = 36;\nlet expanded = false;\n\nfunction num(key, fb) { const v = Number(pref(key)); return isFinite(v) ? v : fb; }\nfunction bool(key) { return !!pref(key); }\n\nfunction screenW() {\n  try { return Number(device.width) || 390; } catch (e) { return 390; }\n}\n\nfunction presetDims() {\n  const p = String(pref(\"preset\") || \"Auto\");\n  const w = screenW();\n  if (p === \"Notch (iPhone X-14)\") return {w: 150, h: 34, top: 6};\n  if (p === \"Dynamic Island (15+ Pro)\") return {w: 126, h: 37, top: 11};\n  if (p === \"Small iPhone\") return {w: 118, h: 34, top: 6};\n  if (p === \"Large iPhone\") return {w: 132, h: 38, top: 12};\n  // Auto: guess by width\n  if (w <= 375) return {w: 118, h: 34, top: 6};\n  if (w >= 430) return {w: 132, h: 38, top: 12};\n  return {w: 126, h: 36, top: 10};\n}\nfunction cfgW(){ const d=presetDims(); return num(\"width\", d.w); }\nfunction cfgH(){ const d=presetDims(); return num(\"height\", d.h); }\nfunction cfgTop(){ const d=presetDims(); return num(\"top\", d.top); }\n\nfunction findWindow() {\n  try {\n    const app = cls(\"UIApplication\").sharedApplication();\n    if (!app) return null;\n    // Prefer keyWindow / windows[0]\n    try { const kw = app.keyWindow(); if (kw) return kw; } catch (e) {}\n    try {\n      const wins = app.windows();\n      if (wins && wins.count && wins.count() > 0) return wins.objectAtIndex_(0);\n    } catch (e) {}\n  } catch (e) {}\n  return null;\n}\n\nfunction ensurePill() {\n  try {\n    if (pill) return pill;\n    containerWindow = findWindow();\n    if (!containerWindow) return null;\n\n    const w = cfgW();\n    const h = cfgH();\n    const top = cfgTop();\n    const x = (screenW() - w) / 2;\n\n    pill = cls(\"UIView\").alloc().initWithFrame_([x, top, w, h]);\n    if (!pill) return null;\n\n    const black = cls(\"UIColor\").blackColor();\n    pill.setBackgroundColor_(black);\n    pill.setAlpha_(Math.max(0.4, Math.min(1, num(\"opacity\", 96) / 100)));\n    try {\n      const layer = pill.layer();\n      layer.setCornerRadius_(num(\"corner\", 18));\n      layer.setMasksToBounds_(1);\n      try { layer.setBorderWidth_(0.5); } catch (e) {}\n      try {\n        const bc = cls(\"UIColor\").colorWithWhite_alpha_(1, 0.12);\n        layer.setBorderColor_(bc.CGColor());\n      } catch (e) {}\n    } catch (e) {}\n\n    // label\n    try {\n      label = cls(\"UILabel\").alloc().initWithFrame_([8, 0, w - 16, h]);\n      label.setText_(\"\");\n      label.setTextAlignment_(1);\n      const white = cls(\"UIColor\").whiteColor();\n      label.setTextColor_(white);\n      try {\n        const font = cls(\"UIFont\").systemFontOfSize_weight_(12, 0.3);\n        if (font) label.setFont_(font);\n      } catch (e) {}\n      pill.addSubview_(label);\n    } catch (e) {}\n\n    try { containerWindow.addSubview_(pill); } catch (e) {\n      try { containerWindow.insertSubview_atIndex_(pill, 999); } catch (e2) {}\n    }\n    whenGone(pill, \"removeFromSuperview\", 0);\n    currentW = w; currentH = h; expanded = false;\n    return pill;\n  } catch (e) {\n    log(\"DynamicNotch ensurePill error\", e);\n    return null;\n  }\n}\n\nfunction layoutPill(w, h, animateLike) {\n  try {\n    if (!pill) return;\n    const top = num(\"top\", 10);\n    const x = (screenW() - w) / 2;\n    // No animation blocks available; step with a few after() frames for smoothness.\n    const steps = animateLike ? 6 : 1;\n    const start = pill.frame ? pill.frame() : [x, top, currentW, currentH];\n    const sx = Number(start[0]) || x;\n    const sy = Number(start[1]) || top;\n    const sw = Number(start[2]) || currentW;\n    const sh = Number(start[3]) || currentH;\n    for (let i = 1; i <= steps; i++) {\n      ((step) => {\n        after(step * 0.02, () => {\n          try {\n            if (!pill) return;\n            const t = step / steps;\n            const nx = sx + (x - sx) * t;\n            const ny = sy + (top - sy) * t;\n            const nw = sw + (w - sw) * t;\n            const nh = sh + (h - sh) * t;\n            pill.setFrame_([nx, ny, nw, nh]);\n            if (label) label.setFrame_([8, 0, nw - 16, nh]);\n            try { pill.layer().setCornerRadius_(Math.min(nw, nh) / 2); } catch (e) {}\n          } catch (e) {}\n        });\n      })(i);\n    }\n    currentW = w; currentH = h;\n  } catch (e) {}\n}\n\nfunction setLabelText(text) {\n  try {\n    if (!label) return;\n    if (!bool(\"showName\")) { label.setText_(\"\"); return; }\n    label.setText_(String(text || \"\"));\n  } catch (e) {}\n}\n\nfunction showPulse(name) {\n  try {\n    if (!on || !bool(\"enabled\")) return;\n    ensurePill();\n    if (!pill) return;\n    pill.setHidden_(0);\n    pill.setAlpha_(Math.max(0.4, Math.min(1, num(\"opacity\", 96) / 100)));\n    setLabelText(name || \"\");\n    if (bool(\"expandOnLaunch\")) {\n      expanded = true;\n      layoutPill(Math.min(cfgW() + 70, screenW() - 40), Math.max(cfgH(), 40), true);\n      after(1.4, () => {\n        try {\n          if (!pill) return;\n          setLabelText(\"\");\n          layoutPill(cfgW(), cfgH(), true);\n          expanded = false;\n          if (bool(\"autoHide\")) after(0.3, () => { try { if (pill && bool(\"autoHide\")) pill.setHidden_(1); } catch(e){} });\n        } catch (e) {}\n      });\n    } else {\n      after(1.2, () => { try { if (pill && bool(\"autoHide\")) pill.setHidden_(1); } catch(e){} });\n    }\n  } catch (e) {}\n}\n\nfunction applyAll() {\n  try {\n    if (!on || !bool(\"enabled\")) {\n      if (pill) { try { pill.setHidden_(1); } catch(e){} }\n      return;\n    }\n    ensurePill();\n    if (!pill) return;\n    pill.setHidden_(0);\n    pill.setAlpha_(Math.max(0.4, Math.min(1, num(\"opacity\", 96) / 100)));\n    if (!expanded) layoutPill(cfgW(), cfgH(), false);\n  } catch (e) {}\n}\n\n// Initial create after SpringBoard UI is ready\nafter(1.0, () => { applyAll(); showPulse(\"DynamicNotch\"); });\nevery(8, () => { if (on && bool(\"enabled\")) ensurePill(); applyAll(); });\nonPrefs(() => applyAll());\nonSwitch(s => {\n  on = s;\n  if (!on) {\n    if (pill) { try { pill.setHidden_(1); setLabelText(\"\"); } catch(e){} }\n  } else {\n    applyAll();\n  }\n});\n\n// Hook app launch to pulse island (best-effort; different iOS versions use different selectors)\ntry {\n  hook(\"SBUIController\", \"activateApplication:fromIcon:location:activationSettings:actions:\", (self, orig, app, icon, loc, settings, actions) => {\n    try {\n      let name = \"App\";\n      try { if (app && app.displayName) name = String(app.displayName()); } catch(e) {}\n      showPulse(name);\n    } catch(e) {}\n    return orig(app, icon, loc, settings, actions);\n  });\n} catch (e) { log(\"DynamicNotch hook1 unavailable\", e); }\n\ntry {\n  hook(\"SBMainWorkspace\", \"systemService:handleOpenApplicationRequest:withCompletion:\", (self, orig, svc, req, completion) => {\n    try { showPulse(\"Opening...\"); } catch(e) {}\n    return orig(svc, req, completion);\n  });\n} catch (e) { /* optional */ }\n"
+}

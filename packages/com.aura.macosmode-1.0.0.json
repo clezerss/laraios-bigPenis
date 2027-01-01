@@ -1,0 +1,99 @@
+{
+ "id": "com.aura.macosmode",
+ "name": "MacOSMode Premium",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Mac-inspired premium mode for iPhone: top menu bar pill, clean dock, hidden clutter, desktop-like feel. Best-effort with lots of settings.",
+ "section": "Premium",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable MacOSMode",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "key": "menuBar",
+   "title": "Show top menu bar pill",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "key": "menuText",
+   "title": "Menu bar text",
+   "kind": "text",
+   "default": "Finder   File   Edit   View   Go"
+  },
+  {
+   "key": "menuWidth",
+   "title": "Menu bar width (%)",
+   "kind": "slider",
+   "default": 96,
+   "min": 50,
+   "max": 100,
+   "step": 1
+  },
+  {
+   "key": "menuHeight",
+   "title": "Menu bar height",
+   "kind": "slider",
+   "default": 28,
+   "min": 20,
+   "max": 44,
+   "step": 1
+  },
+  {
+   "key": "menuTop",
+   "title": "Menu bar top offset",
+   "kind": "slider",
+   "default": 6,
+   "min": 0,
+   "max": 50,
+   "step": 1
+  },
+  {
+   "key": "clearDock",
+   "title": "Clear dock background",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "key": "hideHomeBar",
+   "title": "Hide home bar",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "key": "hidePageDots",
+   "title": "Hide page dots",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "key": "hideIconLabels",
+   "title": "Hide icon labels",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "key": "hideBadges",
+   "title": "Hide icon badges",
+   "kind": "switch",
+   "default": false
+  },
+  {
+   "key": "dockAlpha",
+   "title": "Dock opacity (%)",
+   "kind": "slider",
+   "default": 95,
+   "min": 20,
+   "max": 100,
+   "step": 5
+  },
+  {
+   "kind": "note",
+   "title": "Mac-style look (best-effort). Does not turn iOS into real macOS; it applies safe visual styling in SpringBoard."
+  }
+ ],
+ "script": "// MacOSMode Premium - Mac-inspired visual mode for iPhone (best-effort).\nlog(\"MacOSMode loading\", device.model);\n\nlet on = true;\nlet bar = null;\nlet barLabel = null;\nfunction num(k,fb){ const v=Number(pref(k)); return isFinite(v)?v:fb; }\nfunction bool(k){ return !!pref(k); }\nfunction sw(){ try{return Number(device.width)||390;}catch(e){return 390;} }\n\nfunction findWindow(){\n  try{ const app=cls(\"UIApplication\").sharedApplication(); if(!app) return null;\n    try{ const kw=app.keyWindow(); if(kw) return kw; }catch(e){}\n    try{ const wins=app.windows(); if(wins&&wins.count&&wins.count()>0) return wins.objectAtIndex_(0);}catch(e){}\n  }catch(e){} return null;\n}\n\nfunction ensureBar(){\n  try{\n    if(bar) return bar;\n    const win=findWindow(); if(!win) return null;\n    const pct=Math.max(50,Math.min(100,num(\"menuWidth\",96)))/100;\n    const w=sw()*pct;\n    const h=num(\"menuHeight\",28);\n    const top=num(\"menuTop\",6);\n    const x=(sw()-w)/2;\n    bar = cls(\"UIView\").alloc().initWithFrame_([x,top,w,h]);\n    if(!bar) return null;\n    bar.setBackgroundColor_(cls(\"UIColor\").colorWithWhite_alpha_(0.1,0.55));\n    try{ const l=bar.layer(); l.setCornerRadius_(10); l.setMasksToBounds_(1); l.setBorderWidth_(0.5); l.setBorderColor_(cls(\"UIColor\").colorWithWhite_alpha_(1,0.12).CGColor()); }catch(e){}\n    try{\n      barLabel = cls(\"UILabel\").alloc().initWithFrame_([10,0,w-20,h]);\n      barLabel.setText_(String(pref(\"menuText\") || \"Finder   File   Edit   View   Go\"));\n      barLabel.setTextAlignment_(0);\n      barLabel.setTextColor_(cls(\"UIColor\").whiteColor());\n      try{ barLabel.setFont_(cls(\"UIFont\").systemFontOfSize_weight_(12,0.35)); }catch(e){}\n      bar.addSubview_(barLabel);\n    }catch(e){}\n    try{ win.addSubview_(bar);}catch(e){}\n    whenGone(bar,\"removeFromSuperview\",0);\n    return bar;\n  }catch(e){ return null; }\n}\n\nfunction applyBar(){\n  try{\n    if(!on || !bool(\"enabled\") || !bool(\"menuBar\")){ if(bar) bar.setHidden_(1); return; }\n    ensureBar(); if(!bar) return;\n    const pct=Math.max(50,Math.min(100,num(\"menuWidth\",96)))/100;\n    const w=sw()*pct; const h=num(\"menuHeight\",28); const top=num(\"menuTop\",6); const x=(sw()-w)/2;\n    bar.setHidden_(0);\n    bar.setFrame_([x,top,w,h]);\n    if(barLabel){ barLabel.setFrame_([10,0,w-20,h]); barLabel.setText_(String(pref(\"menuText\")||\"Finder   File   Edit   View   Go\")); }\n  }catch(e){}\n}\n\nfunction safeHide(view, hide){ try{ if(!view) return; whenGone(view,\"setHidden:\",0); if(view.isHidden()!==hide) view.setHidden_(hide);}catch(e){} }\nfunction safeAlpha(view, a){ try{ if(!view) return; whenGone(view,\"setAlpha:\",1); const cur=Number(view.alpha?view.alpha():1); if(Math.abs(cur-a)>0.01) view.setAlpha_(a);}catch(e){} }\n\nfunction apply(){\n  const en = on && bool(\"enabled\");\n  for (const dock of views(\"SBFloatingDockPlatterView\")){\n    try{\n      whenGone(dock,\"sbh_applyDockGlass\",0);\n      const wantClear = en && bool(\"clearDock\");\n      const has = !!dock.sbh_hasGlass();\n      if (wantClear && has) dock.sbh_removeGlass();\n      else if (!wantClear && !has) dock.sbh_applyDockGlass();\n      safeAlpha(dock, en ? Math.max(0.2,Math.min(1,num(\"dockAlpha\",95)/100)) : 1);\n    }catch(e){}\n  }\n  for (const dock of views(\"SBDockView\")) safeAlpha(dock, en ? Math.max(0.2,Math.min(1,num(\"dockAlpha\",95)/100)) : 1);\n  for (const v of views(\"MTLumaDodgePillView\")) safeHide(v, en && bool(\"hideHomeBar\"));\n  for (const v of views(\"SBIconListPageControl\")) safeHide(v, en && bool(\"hidePageDots\"));\n  for (const v of views(\"SBIconBadgeView\")) safeHide(v, en && bool(\"hideBadges\"));\n  applyBar();\n}\n\nafter(1, () => apply());\nevery(5, () => apply());\nonPrefs(() => apply());\nonSwitch(s => { on=s; if(!on && bar){ try{bar.setHidden_(1);}catch(e){} } apply(); });\n\nhook(\"SBIconView\", \"setIconLabelAlpha:\", (self, orig, alpha) => {\n  try { if (on && bool(\"enabled\") && bool(\"hideIconLabels\")) return orig(0); } catch(e) {}\n  return orig(alpha);\n});\n\nlog(\"MacOSMode ready\");\n"
+}

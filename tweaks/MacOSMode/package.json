@@ -1,0 +1,23 @@
+{
+  "id": "com.aura.macosmode",
+  "name": "MacOSMode Premium",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Premium",
+  "description": "Mac-inspired premium mode for iPhone: top menu bar pill, clean dock, hidden clutter, desktop-like feel. Best-effort with lots of settings.",
+  "prefs": [
+    { "key": "enabled", "title": "Enable MacOSMode", "kind": "switch", "default": true },
+    { "key": "menuBar", "title": "Show top menu bar pill", "kind": "switch", "default": true },
+    { "key": "menuText", "title": "Menu bar text", "kind": "text", "default": "Finder   File   Edit   View   Go" },
+    { "key": "menuWidth", "title": "Menu bar width (%)", "kind": "slider", "default": 96, "min": 50, "max": 100, "step": 1 },
+    { "key": "menuHeight", "title": "Menu bar height", "kind": "slider", "default": 28, "min": 20, "max": 44, "step": 1 },
+    { "key": "menuTop", "title": "Menu bar top offset", "kind": "slider", "default": 6, "min": 0, "max": 50, "step": 1 },
+    { "key": "clearDock", "title": "Clear dock background", "kind": "switch", "default": true },
+    { "key": "hideHomeBar", "title": "Hide home bar", "kind": "switch", "default": true },
+    { "key": "hidePageDots", "title": "Hide page dots", "kind": "switch", "default": true },
+    { "key": "hideIconLabels", "title": "Hide icon labels", "kind": "switch", "default": true },
+    { "key": "hideBadges", "title": "Hide icon badges", "kind": "switch", "default": false },
+    { "key": "dockAlpha", "title": "Dock opacity (%)", "kind": "slider", "default": 95, "min": 20, "max": 100, "step": 5 },
+    { "kind": "note", "title": "Mac-style look (best-effort). Does not turn iOS into real macOS; it applies safe visual styling in SpringBoard." }
+  ]
+}
