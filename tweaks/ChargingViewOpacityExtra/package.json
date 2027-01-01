@@ -1,0 +1,25 @@
+{
+  "id": "com.aura.a.extra.cschargingview",
+  "name": "Charging View Opacity (Extra)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Lock Screen",
+  "description": "Adjusts opacity of Charging View (CSChargingView) when present.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Charging View Opacity (Extra)",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "key": "alpha",
+      "title": "Opacity (%)",
+      "kind": "slider",
+      "default": 80,
+      "min": 0,
+      "max": 100,
+      "step": 5
+    }
+  ]
+}

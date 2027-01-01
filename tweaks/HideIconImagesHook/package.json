@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hook.hideiconimage",
+  "name": "Hide Icon Images Hook",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Icons",
+  "description": "Forces icon images alpha to 0 via hook (best-effort).",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Icon Images Hook",
+      "kind": "switch",
+      "default": false
+    }
+  ]
+}

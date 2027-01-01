@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h.extra.uistatusbarwifiitem",
+  "name": "Hide Wi-Fi Status Item (Extra)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Status Bar",
+  "description": "Hides Wi-Fi Status Item (_UIStatusBarWifiItem) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Wi-Fi Status Item (Extra)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

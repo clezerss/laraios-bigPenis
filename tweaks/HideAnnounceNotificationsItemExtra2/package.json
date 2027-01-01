@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h2.uistatusbarindicatorannouncenotificationsitem",
+  "name": "Hide Announce Notifications Item (Extra2)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Status Bar",
+  "description": "Hides Announce Notifications Item (_UIStatusBarIndicatorAnnounceNotificationsItem) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Announce Notifications Item (Extra2)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

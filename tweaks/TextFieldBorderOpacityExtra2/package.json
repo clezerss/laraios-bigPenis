@@ -1,0 +1,25 @@
+{
+  "id": "com.aura.a2.uitextfieldborderview",
+  "name": "Text Field Border Opacity (Extra2)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "System",
+  "description": "Adjusts opacity of Text Field Border (UITextFieldBorderView) when present.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Text Field Border Opacity (Extra2)",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "key": "alpha",
+      "title": "Opacity (%)",
+      "kind": "slider",
+      "default": 70,
+      "min": 0,
+      "max": 100,
+      "step": 5
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h.extra.sbiconlabelimage",
+  "name": "Hide Icon Label Image (Extra)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Icons",
+  "description": "Hides Icon Label Image (SBIconLabelImage) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Icon Label Image (Extra)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

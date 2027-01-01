@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hk.sbfloatingdockrecentappsviewsethidden",
+  "name": "Hide Dock Recents Hook",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Dock",
+  "description": "Hook-based tweak: Hide Dock Recents Hook (SBFloatingDockRecentAppsView setHidden:). Lightweight setter hook.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Dock Recents Hook",
+      "kind": "switch",
+      "default": false
+    }
+  ]
+}

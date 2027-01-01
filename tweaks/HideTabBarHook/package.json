@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hk.uitabbarsethidden",
+  "name": "Hide Tab Bar Hook",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "System",
+  "description": "Hook-based tweak: Hide Tab Bar Hook (UITabBar setHidden:). Lightweight setter hook.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Tab Bar Hook",
+      "kind": "switch",
+      "default": false
+    }
+  ]
+}

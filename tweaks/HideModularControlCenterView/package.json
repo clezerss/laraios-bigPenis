@@ -1,0 +1,20 @@
+{
+  "id": "com.aura.hideview.ccuimodularcontrolcenterview",
+  "name": "Hide Modular Control Center View",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Control Center",
+  "description": "Hides Modular Control Center View (CCUIModularControlCenterView) when present. Safe no-op if class is absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Modular Control Center View",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "kind": "note",
+      "title": "Safe: uses views() lookup only; does nothing if this class is not on screen."
+    }
+  ]
+}

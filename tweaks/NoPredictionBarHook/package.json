@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hook.nopredictionbar",
+  "name": "No Prediction Bar Hook",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Keyboard",
+  "description": "Hides prediction bar view.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable No Prediction Bar Hook",
+      "kind": "switch",
+      "default": false
+    }
+  ]
+}

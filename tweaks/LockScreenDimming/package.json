@@ -1,0 +1,25 @@
+{
+  "id": "com.aura.alpha.sblockscreenmanager",
+  "name": "Lock Screen Dimming",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Lock Screen",
+  "description": "Adjust opacity of Lock Screen Dimming (SBLockScreenManager).",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Lock Screen Dimming",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "key": "alpha",
+      "title": "Opacity (%)",
+      "kind": "slider",
+      "default": 100,
+      "min": 0,
+      "max": 100,
+      "step": 5
+    }
+  ]
+}

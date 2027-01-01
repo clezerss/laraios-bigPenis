@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h2.uistatusbarfullbackgroundactivityitem",
+  "name": "Hide Full Background Activity Item (Extra2)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Status Bar",
+  "description": "Hides Full Background Activity Item (_UIStatusBarFullBackgroundActivityItem) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Full Background Activity Item (Extra2)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

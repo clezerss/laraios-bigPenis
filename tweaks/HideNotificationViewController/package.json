@@ -1,0 +1,20 @@
+{
+  "id": "com.aura.hideview.ncnotificationviewcontrollerview",
+  "name": "Hide Notification View Controller",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Notifications",
+  "description": "Hides Notification View Controller (NCNotificationViewControllerView) when present. Safe no-op if class is absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Notification View Controller",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "kind": "note",
+      "title": "Safe: uses views() lookup only; does nothing if this class is not on screen."
+    }
+  ]
+}

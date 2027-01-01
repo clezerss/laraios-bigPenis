@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h.extra.sbiconlistpagecontrol",
+  "name": "Hide Home Page Dots View (Extra)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Home Screen",
+  "description": "Hides Home Page Dots View (SBIconListPageControl) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Home Page Dots View (Extra)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

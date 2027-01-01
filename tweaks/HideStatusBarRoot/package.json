@@ -1,0 +1,20 @@
+{
+  "id": "com.aura.hideview._uistatusbar",
+  "name": "Hide Status Bar Root",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Status Bar",
+  "description": "Hides Status Bar Root (_UIStatusBar) when present. Safe no-op if class is absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Status Bar Root",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "kind": "note",
+      "title": "Safe: uses views() lookup only; does nothing if this class is not on screen."
+    }
+  ]
+}

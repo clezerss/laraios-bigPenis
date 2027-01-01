@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h.extra.sbiconwidgetintroductionpopoverview",
+  "name": "Hide Widget Intro Popover (Extra)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Widgets",
+  "description": "Hides Widget Intro Popover (SBIconWidgetIntroductionPopoverView) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Widget Intro Popover (Extra)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

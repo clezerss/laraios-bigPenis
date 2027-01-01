@@ -1,0 +1,25 @@
+{
+  "id": "com.aura.a.extra.uistatusbarbluetoothitem",
+  "name": "Bluetooth Status Item Opacity (Extra)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Status Bar",
+  "description": "Adjusts opacity of Bluetooth Status Item (_UIStatusBarBluetoothItem) when present.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Bluetooth Status Item Opacity (Extra)",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "key": "alpha",
+      "title": "Opacity (%)",
+      "kind": "slider",
+      "default": 80,
+      "min": 0,
+      "max": 100,
+      "step": 5
+    }
+  ]
+}

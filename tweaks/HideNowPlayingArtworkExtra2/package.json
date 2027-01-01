@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h2.mruartworkview",
+  "name": "Hide Now Playing Artwork (Extra2)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Control Center",
+  "description": "Hides Now Playing Artwork (MRUArtworkView) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Now Playing Artwork (Extra2)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

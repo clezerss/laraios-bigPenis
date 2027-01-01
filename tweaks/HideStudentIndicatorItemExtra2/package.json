@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h2.uistatusbarindicatorstudentitem",
+  "name": "Hide Student Indicator Item (Extra2)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Status Bar",
+  "description": "Hides Student Indicator Item (_UIStatusBarIndicatorStudentItem) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Student Indicator Item (Extra2)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

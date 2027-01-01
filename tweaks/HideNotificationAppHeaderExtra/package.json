@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h.extra.ncnotificationappsectionlistheaderview",
+  "name": "Hide Notification App Header (Extra)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Notifications",
+  "description": "Hides Notification App Header (NCNotificationAppSectionListHeaderView) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Notification App Header (Extra)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

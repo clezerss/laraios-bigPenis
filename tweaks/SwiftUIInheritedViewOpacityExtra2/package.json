@@ -1,0 +1,25 @@
+{
+  "id": "com.aura.a2.ttc7swiftuip33a34643117f00277b93debab70ec0697116uiinheritedview",
+  "name": "SwiftUI Inherited View Opacity (Extra2)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "System",
+  "description": "Adjusts opacity of SwiftUI Inherited View (_TtC7SwiftUIP33_A34643117F00277B93DEBAB70EC0697116_UIInheritedView) when present.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable SwiftUI Inherited View Opacity (Extra2)",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "key": "alpha",
+      "title": "Opacity (%)",
+      "kind": "slider",
+      "default": 70,
+      "min": 0,
+      "max": 100,
+      "step": 5
+    }
+  ]
+}

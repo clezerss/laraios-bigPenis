@@ -1,0 +1,20 @@
+{
+  "id": "com.aura.hideview.sbhclockapplicationiconimageview",
+  "name": "Hide Clock Icon Image",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Icons",
+  "description": "Hides Clock Icon Image (SBHClockApplicationIconImageView) when present. Safe no-op if class is absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Clock Icon Image",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "kind": "note",
+      "title": "Safe: uses views() lookup only; does nothing if this class is not on screen."
+    }
+  ]
+}

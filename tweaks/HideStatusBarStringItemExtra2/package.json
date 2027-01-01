@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h2.uistatusbarstringitem",
+  "name": "Hide Status Bar String Item (Extra2)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Status Bar",
+  "description": "Hides Status Bar String Item (_UIStatusBarStringItem) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Status Bar String Item (Extra2)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h2.sbfoldericonimagecache",
+  "name": "Hide Folder Icon Image Cache View (Extra2)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Folders",
+  "description": "Hides Folder Icon Image Cache View (SBFolderIconImageCache) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Folder Icon Image Cache View (Extra2)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h.extra.csquickactionsbutton",
+  "name": "Hide Lock Quick Action Button (Extra)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Lock Screen",
+  "description": "Hides Lock Quick Action Button (CSQuickActionsButton) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Lock Quick Action Button (Extra)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hk.uistatusbartimeitemsethidden",
+  "name": "Hide Status Bar Time Hook",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Status Bar",
+  "description": "Hook-based tweak: Hide Status Bar Time Hook (_UIStatusBarTimeItem setHidden:). Lightweight setter hook.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Status Bar Time Hook",
+      "kind": "switch",
+      "default": false
+    }
+  ]
+}

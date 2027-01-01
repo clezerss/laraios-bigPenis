@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hk.sbfloatingdockrecentappsviewsetalpha",
+  "name": "Dock Recents Alpha Hook",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Dock",
+  "description": "Hook-based tweak: Dock Recents Alpha Hook (SBFloatingDockRecentAppsView setAlpha:). Lightweight setter hook.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Dock Recents Alpha Hook",
+      "kind": "switch",
+      "default": false
+    }
+  ]
+}

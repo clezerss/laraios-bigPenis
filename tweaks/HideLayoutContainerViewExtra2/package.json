@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h2.uilayoutcontainerview",
+  "name": "Hide Layout Container View (Extra2)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "System",
+  "description": "Hides Layout Container View (UILayoutContainerView) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Layout Container View (Extra2)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

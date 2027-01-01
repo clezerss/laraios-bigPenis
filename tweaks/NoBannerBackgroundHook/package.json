@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hook.nobannerbg",
+  "name": "No Banner Background Hook",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Notifications",
+  "description": "Hides notification banner background.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable No Banner Background Hook",
+      "kind": "switch",
+      "default": false
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h2.uinavigationbarcontentview",
+  "name": "Hide Navigation Bar Content (Extra2)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "System",
+  "description": "Hides Navigation Bar Content (_UINavigationBarContentView) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Navigation Bar Content (Extra2)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

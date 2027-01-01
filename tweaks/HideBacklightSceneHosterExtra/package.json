@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h.extra.sbbacklightfrontboardscenehosterview",
+  "name": "Hide Backlight Scene Hoster (Extra)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Lock Screen",
+  "description": "Hides Backlight Scene Hoster (SBBacklightFrontBoardSceneHosterView) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Backlight Scene Hoster (Extra)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

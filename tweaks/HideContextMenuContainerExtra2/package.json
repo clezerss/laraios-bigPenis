@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h2.uicontextmenucontainerview",
+  "name": "Hide Context Menu Container (Extra2)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "System",
+  "description": "Hides Context Menu Container (_UIContextMenuContainerView) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Context Menu Container (Extra2)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

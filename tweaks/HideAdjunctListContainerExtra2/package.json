@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h2.csadjunctlistitemcontainerview",
+  "name": "Hide Adjunct List Container (Extra2)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Lock Screen",
+  "description": "Hides Adjunct List Container (CSAdjunctListItemContainerView) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Adjunct List Container (Extra2)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "com.aura.hideview.uikeyboarddockview",
+  "name": "Hide Keyboard Dock View",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Keyboard",
+  "description": "Hides Keyboard Dock View (UIKeyboardDockView) when present. Safe no-op if class is absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Keyboard Dock View",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "kind": "note",
+      "title": "Safe: uses views() lookup only; does nothing if this class is not on screen."
+    }
+  ]
+}

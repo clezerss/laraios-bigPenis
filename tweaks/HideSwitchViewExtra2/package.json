@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h2.uiswitch",
+  "name": "Hide Switch View (Extra2)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "System",
+  "description": "Hides Switch View (UISwitch) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Switch View (Extra2)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

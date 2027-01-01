@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h2.uistatusbarbatterypercentitem",
+  "name": "Hide Battery Percent Item (Extra2)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Status Bar",
+  "description": "Hides Battery Percent Item (_UIStatusBarBatteryPercentItem) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Battery Percent Item (Extra2)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

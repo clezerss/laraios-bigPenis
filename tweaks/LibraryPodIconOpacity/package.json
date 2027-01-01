@@ -1,0 +1,25 @@
+{
+  "id": "com.aura.alpha.sbhlibrarypodcategoryiconview",
+  "name": "Library Pod Icon Opacity",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "App Library",
+  "description": "Adjust opacity of Library Pod Icon (SBHLibraryPodCategoryIconView).",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Library Pod Icon Opacity",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "key": "alpha",
+      "title": "Opacity (%)",
+      "kind": "slider",
+      "default": 100,
+      "min": 0,
+      "max": 100,
+      "step": 5
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "com.aura.a2.sbfoldercontrollerbackgroundview",
+  "name": "Folder Controller Background Opacity (Extra2)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Folders",
+  "description": "Adjusts opacity of Folder Controller Background (SBFolderControllerBackgroundView) when present.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Folder Controller Background Opacity (Extra2)",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "key": "alpha",
+      "title": "Opacity (%)",
+      "kind": "slider",
+      "default": 70,
+      "min": 0,
+      "max": 100,
+      "step": 5
+    }
+  ]
+}

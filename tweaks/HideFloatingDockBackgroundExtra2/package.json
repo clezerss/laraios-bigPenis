@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h2.sbfloatingdockbackgroundview",
+  "name": "Hide Floating Dock Background (Extra2)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Dock",
+  "description": "Hides Floating Dock Background (SBFloatingDockBackgroundView) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Floating Dock Background (Extra2)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

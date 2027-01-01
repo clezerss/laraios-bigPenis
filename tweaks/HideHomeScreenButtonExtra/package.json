@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h.extra.sbhomescreenbutton",
+  "name": "Hide Home Screen Button (Extra)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Home Screen",
+  "description": "Hides Home Screen Button (SBHomeScreenButton) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Home Screen Button (Extra)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

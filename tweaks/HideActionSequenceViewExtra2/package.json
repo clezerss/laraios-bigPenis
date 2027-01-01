@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h2.uiinterfaceactionrepresentationssequenceview",
+  "name": "Hide Action Sequence View (Extra2)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "System",
+  "description": "Hides Action Sequence View (_UIInterfaceActionRepresentationsSequenceView) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Action Sequence View (Extra2)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

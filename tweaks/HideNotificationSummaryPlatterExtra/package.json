@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h.extra.ncnotificationsummaryplatterview",
+  "name": "Hide Notification Summary Platter (Extra)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Notifications",
+  "description": "Hides Notification Summary Platter (NCNotificationSummaryPlatterView) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Notification Summary Platter (Extra)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

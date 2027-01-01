@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h.extra.ncnotificationshortlookview",
+  "name": "Hide Notification Short Look (Extra)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Notifications",
+  "description": "Hides Notification Short Look (NCNotificationShortLookView) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Notification Short Look (Extra)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

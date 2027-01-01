@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h.extra.uistatusbarbluetoothitem",
+  "name": "Hide Bluetooth Status Item (Extra)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Status Bar",
+  "description": "Hides Bluetooth Status Item (_UIStatusBarBluetoothItem) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Bluetooth Status Item (Extra)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

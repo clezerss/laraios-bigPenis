@@ -1,0 +1,25 @@
+{
+  "id": "com.aura.a2.uiwindow",
+  "name": "Window View Generic Opacity (Extra2)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "System",
+  "description": "Adjusts opacity of Window View Generic (UIWindow) when present.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Window View Generic Opacity (Extra2)",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "key": "alpha",
+      "title": "Opacity (%)",
+      "kind": "slider",
+      "default": 70,
+      "min": 0,
+      "max": 100,
+      "step": 5
+    }
+  ]
+}

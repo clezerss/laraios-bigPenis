@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h2.uistatusbarpillview",
+  "name": "Hide Status Bar Pill View (Extra2)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Status Bar",
+  "description": "Hides Status Bar Pill View (_UIStatusBarPillView) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Status Bar Pill View (Extra2)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

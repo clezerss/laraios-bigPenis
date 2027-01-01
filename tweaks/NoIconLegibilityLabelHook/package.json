@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hook.noiconlegibility",
+  "name": "No Icon Legibility Label Hook",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Icons",
+  "description": "Hides icon legibility labels via hook.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable No Icon Legibility Label Hook",
+      "kind": "switch",
+      "default": false
+    }
+  ]
+}

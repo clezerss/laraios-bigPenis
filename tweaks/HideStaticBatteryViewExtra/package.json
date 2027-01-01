@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h.extra.uistaticbatteryview",
+  "name": "Hide Static Battery View (Extra)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Status Bar",
+  "description": "Hides Static Battery View (_UIStaticBatteryView) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Static Battery View (Extra)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

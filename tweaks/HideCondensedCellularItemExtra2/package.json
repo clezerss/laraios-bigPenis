@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h2.uistatusbarcellularcondenseditem",
+  "name": "Hide Condensed Cellular Item (Extra2)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Status Bar",
+  "description": "Hides Condensed Cellular Item (_UIStatusBarCellularCondensedItem) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Condensed Cellular Item (Extra2)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

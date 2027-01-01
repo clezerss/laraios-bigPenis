@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hk.sbiconbadgeviewsethidden",
+  "name": "Hide Icon Badge Hook",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Icons",
+  "description": "Hook-based tweak: Hide Icon Badge Hook (SBIconBadgeView setHidden:). Lightweight setter hook.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Icon Badge Hook",
+      "kind": "switch",
+      "default": false
+    }
+  ]
+}

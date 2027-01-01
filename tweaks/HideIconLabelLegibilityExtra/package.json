@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h.extra.sbiconlegibilitylabelview",
+  "name": "Hide Icon Label Legibility (Extra)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Icons",
+  "description": "Hides Icon Label Legibility (SBIconLegibilityLabelView) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Icon Label Legibility (Extra)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

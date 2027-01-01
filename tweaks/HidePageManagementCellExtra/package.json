@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h.extra.sbhpagemanagementcellview",
+  "name": "Hide Page Management Cell (Extra)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Home Screen",
+  "description": "Hides Page Management Cell (SBHPageManagementCellView) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Page Management Cell (Extra)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

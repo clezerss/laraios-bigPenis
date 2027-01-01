@@ -1,0 +1,25 @@
+{
+  "id": "com.aura.a2.sbhwidgetwrapperview",
+  "name": "Widget Wrapper View Opacity (Extra2)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Widgets",
+  "description": "Adjusts opacity of Widget Wrapper View (SBHWidgetWrapperView) when present.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Widget Wrapper View Opacity (Extra2)",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "key": "alpha",
+      "title": "Opacity (%)",
+      "kind": "slider",
+      "default": 70,
+      "min": 0,
+      "max": 100,
+      "step": 5
+    }
+  ]
+}

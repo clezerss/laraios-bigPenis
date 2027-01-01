@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hook.noswitchertitle",
+  "name": "No Switcher Title Hook",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "System",
+  "description": "Hides switcher title view.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable No Switcher Title Hook",
+      "kind": "switch",
+      "default": false
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h.extra.uitamicadaptorview",
+  "name": "Hide TAMIC Adaptor View (Extra)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "System",
+  "description": "Hides TAMIC Adaptor View (_UITAMICAdaptorView) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide TAMIC Adaptor View (Extra)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

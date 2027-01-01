@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h.extra.ncnotificationlistsectionheaderview",
+  "name": "Hide Notification Section Header (Extra)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Notifications",
+  "description": "Hides Notification Section Header (NCNotificationListSectionHeaderView) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Notification Section Header (Extra)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

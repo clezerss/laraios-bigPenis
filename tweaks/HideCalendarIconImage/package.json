@@ -1,0 +1,20 @@
+{
+  "id": "com.aura.hideview.sbcalendarapplicationiconimageview",
+  "name": "Hide Calendar Icon Image",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Icons",
+  "description": "Hides Calendar Icon Image (SBCalendarApplicationIconImageView) when present. Safe no-op if class is absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Calendar Icon Image",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "kind": "note",
+      "title": "Safe: uses views() lookup only; does nothing if this class is not on screen."
+    }
+  ]
+}

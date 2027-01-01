@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h2.sbhlibrarypodbackgroundview",
+  "name": "Hide Library Pod Background (Extra2)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "App Library",
+  "description": "Hides Library Pod Background (SBHLibraryPodBackgroundView) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Library Pod Background (Extra2)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

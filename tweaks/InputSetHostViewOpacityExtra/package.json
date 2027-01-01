@@ -1,0 +1,25 @@
+{
+  "id": "com.aura.a.extra.uiinputsethostview",
+  "name": "Input Set Host View Opacity (Extra)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Keyboard",
+  "description": "Adjusts opacity of Input Set Host View (UIInputSetHostView) when present.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Input Set Host View Opacity (Extra)",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "key": "alpha",
+      "title": "Opacity (%)",
+      "kind": "slider",
+      "default": 80,
+      "min": 0,
+      "max": 100,
+      "step": 5
+    }
+  ]
+}

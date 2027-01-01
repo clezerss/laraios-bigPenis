@@ -1,0 +1,25 @@
+{
+  "id": "com.aura.a2.csadjunctlistitemcontainerview",
+  "name": "Adjunct List Container Opacity (Extra2)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Lock Screen",
+  "description": "Adjusts opacity of Adjunct List Container (CSAdjunctListItemContainerView) when present.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Adjunct List Container Opacity (Extra2)",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "key": "alpha",
+      "title": "Opacity (%)",
+      "kind": "slider",
+      "default": 70,
+      "min": 0,
+      "max": 100,
+      "step": 5
+    }
+  ]
+}

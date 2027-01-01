@@ -1,0 +1,25 @@
+{
+  "id": "com.aura.a2.uicontextmenuview",
+  "name": "Context Menu View Opacity (Extra2)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "System",
+  "description": "Adjusts opacity of Context Menu View (_UIContextMenuView) when present.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Context Menu View Opacity (Extra2)",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "key": "alpha",
+      "title": "Opacity (%)",
+      "kind": "slider",
+      "default": 70,
+      "min": 0,
+      "max": 100,
+      "step": 5
+    }
+  ]
+}

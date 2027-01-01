@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h.extra.sbfloatingdockrecentappsview",
+  "name": "Hide Floating Dock Recents (Extra)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Dock",
+  "description": "Hides Floating Dock Recents (SBFloatingDockRecentAppsView) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Floating Dock Recents (Extra)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

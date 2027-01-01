@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h.extra.sbicondotlabelaccessoryview",
+  "name": "Hide Icon Dot Accessory (Extra)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Icons",
+  "description": "Hides Icon Dot Accessory (SBIconDotLabelAccessoryView) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Icon Dot Accessory (Extra)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

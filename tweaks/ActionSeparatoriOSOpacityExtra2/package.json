@@ -1,0 +1,25 @@
+{
+  "id": "com.aura.a2.uiinterfaceactionitemseparatorviewios",
+  "name": "Action Separator iOS Opacity (Extra2)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "System",
+  "description": "Adjusts opacity of Action Separator iOS (_UIInterfaceActionItemSeparatorView_iOS) when present.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Action Separator iOS Opacity (Extra2)",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "key": "alpha",
+      "title": "Opacity (%)",
+      "kind": "slider",
+      "default": 70,
+      "min": 0,
+      "max": 100,
+      "step": 5
+    }
+  ]
+}

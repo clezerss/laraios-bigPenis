@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h.extra.sbiconimagecrossfadeview",
+  "name": "Hide Icon Crossfade View (Extra)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Icons",
+  "description": "Hides Icon Crossfade View (SBIconImageCrossfadeView) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Icon Crossfade View (Extra)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

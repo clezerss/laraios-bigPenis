@@ -4,7 +4,7 @@
 
 ## Что внутри
 
-- **210 твиков** (200+), сгруппированных по секциям: Premium, Dock, Home Screen, Folders, Icons, Status Bar, Lock Screen, Notifications, Widgets, Control Center, Keyboard, System, App Library.
+- **784 твика** (200+ и потом ещё 500+), сгруппированных по секциям: Premium, Dock, Home Screen, Folders, Icons, Status Bar, Lock Screen, Notifications, Widgets, Control Center, Keyboard, System, App Library.
 - Флагманский твик **Aura Premium** (`com.aura.premium`) — all-in-one твик с аккуратными настройками (dock, папки, точки страниц, лейблы, home bar, бейджи, виджеты и т.д.).
 - Все твики — скриптовые (`tweak.js` + `package.json`), в формате jinsb source.
 
@@ -48,7 +48,7 @@ python tools/make_source.py /path/to/jinsb-premium-source -o /path/to/public
 
 ```bash
 python /path/to/jinsb/tools/make_source.py . -o /tmp/aura-built
-# => repo.json: 210 tweak(s)
+# => repo.json: 784 tweak(s)
 ```
 
 ## Структура

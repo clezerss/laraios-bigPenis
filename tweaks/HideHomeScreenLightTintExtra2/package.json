@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h2.sbhomescreenbackdroplighttintview",
+  "name": "Hide Home Screen Light Tint (Extra2)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Home Screen",
+  "description": "Hides Home Screen Light Tint (SBHomeScreenBackdropLightTintView) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Home Screen Light Tint (Extra2)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

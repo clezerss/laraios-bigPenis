@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h2.uicutoutshadowview",
+  "name": "Hide Cutout Shadow View (Extra2)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "System",
+  "description": "Hides Cutout Shadow View (_UICutoutShadowView) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Cutout Shadow View (Extra2)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

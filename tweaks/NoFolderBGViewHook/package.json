@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hook.nofolderbgview",
+  "name": "No Folder BG View Hook",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Folders",
+  "description": "Hides folder background view via hook.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable No Folder BG View Hook",
+      "kind": "switch",
+      "default": false
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h2.ncnotificationmanagementview",
+  "name": "Hide Notification Management View (Extra2)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Notifications",
+  "description": "Hides Notification Management View (NCNotificationManagementView) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Notification Management View (Extra2)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

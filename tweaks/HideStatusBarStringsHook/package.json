@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hk.uistatusbarstringviewsethidden",
+  "name": "Hide Status Bar Strings Hook",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Status Bar",
+  "description": "Hook-based tweak: Hide Status Bar Strings Hook (_UIStatusBarStringView setHidden:). Lightweight setter hook.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Status Bar Strings Hook",
+      "kind": "switch",
+      "default": false
+    }
+  ]
+}

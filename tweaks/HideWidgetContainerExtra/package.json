@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h.extra.sbhwidgetcontainerview",
+  "name": "Hide Widget Container (Extra)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Widgets",
+  "description": "Hides Widget Container (SBHWidgetContainerView) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Widget Container (Extra)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

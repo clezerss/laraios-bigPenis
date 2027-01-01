@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h.extra.cspagecontrol",
+  "name": "Hide Lock Screen Page Control (Extra)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Lock Screen",
+  "description": "Hides Lock Screen Page Control (CSPageControl) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Lock Screen Page Control (Extra)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

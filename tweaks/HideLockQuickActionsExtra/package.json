@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hk.csquickactionsviewsethidden",
+  "name": "Hide Lock Quick Actions Extra",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Lock Screen",
+  "description": "Hook-based tweak: Hide Lock Quick Actions Extra (CSQuickActionsView setHidden:). Lightweight setter hook.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Lock Quick Actions Extra",
+      "kind": "switch",
+      "default": false
+    }
+  ]
+}

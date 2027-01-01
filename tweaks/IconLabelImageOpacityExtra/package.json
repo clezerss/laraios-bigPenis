@@ -1,0 +1,25 @@
+{
+  "id": "com.aura.a.extra.sbiconlabelimage",
+  "name": "Icon Label Image Opacity (Extra)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Icons",
+  "description": "Adjusts opacity of Icon Label Image (SBIconLabelImage) when present.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Icon Label Image Opacity (Extra)",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "key": "alpha",
+      "title": "Opacity (%)",
+      "kind": "slider",
+      "default": 80,
+      "min": 0,
+      "max": 100,
+      "step": 5
+    }
+  ]
+}

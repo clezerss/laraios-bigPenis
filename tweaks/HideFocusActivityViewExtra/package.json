@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h.extra.csfocusactivityview",
+  "name": "Hide Focus Activity View (Extra)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Lock Screen",
+  "description": "Hides Focus Activity View (CSFocusActivityView) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Focus Activity View (Extra)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

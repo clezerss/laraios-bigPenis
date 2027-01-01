@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h2.sbhwidgetwrapperview",
+  "name": "Hide Widget Wrapper View (Extra2)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Widgets",
+  "description": "Hides Widget Wrapper View (SBHWidgetWrapperView) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Widget Wrapper View (Extra2)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

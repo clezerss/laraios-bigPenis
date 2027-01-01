@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h.extra.sbiconbadgeview",
+  "name": "Hide Icon Badge (Extra)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Icons",
+  "description": "Hides Icon Badge (SBIconBadgeView) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Icon Badge (Extra)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

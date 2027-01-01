@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hk.sbfolderbackgroundviewsethidden",
+  "name": "Hide Folder BG Hook Extra",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Folders",
+  "description": "Hook-based tweak: Hide Folder BG Hook Extra (SBFolderBackgroundView setHidden:). Lightweight setter hook.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Folder BG Hook Extra",
+      "kind": "switch",
+      "default": false
+    }
+  ]
+}

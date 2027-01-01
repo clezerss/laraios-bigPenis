@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h.extra.ccuisensorstatusview",
+  "name": "Hide CC Sensor Status View (Extra)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Control Center",
+  "description": "Hides CC Sensor Status View (CCUISensorStatusView) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide CC Sensor Status View (Extra)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

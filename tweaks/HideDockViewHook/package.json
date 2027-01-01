@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hook.hidedockview",
+  "name": "Hide Dock View Hook",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Dock",
+  "description": "Forces dock view hidden via hook.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Dock View Hook",
+      "kind": "switch",
+      "default": false
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h.extra.ccuiconnectivitybuttonview",
+  "name": "Hide CC Connectivity Button (Extra)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Control Center",
+  "description": "Hides CC Connectivity Button (CCUIConnectivityButtonView) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide CC Connectivity Button (Extra)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

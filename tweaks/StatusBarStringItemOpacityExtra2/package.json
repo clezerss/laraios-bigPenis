@@ -1,0 +1,25 @@
+{
+  "id": "com.aura.a2.uistatusbarstringitem",
+  "name": "Status Bar String Item Opacity (Extra2)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Status Bar",
+  "description": "Adjusts opacity of Status Bar String Item (_UIStatusBarStringItem) when present.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Status Bar String Item Opacity (Extra2)",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "key": "alpha",
+      "title": "Opacity (%)",
+      "kind": "slider",
+      "default": 70,
+      "min": 0,
+      "max": 100,
+      "step": 5
+    }
+  ]
+}

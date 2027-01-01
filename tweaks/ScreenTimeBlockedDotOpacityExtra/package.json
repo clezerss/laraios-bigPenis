@@ -1,0 +1,25 @@
+{
+  "id": "com.aura.a.extra.sbiconblockedforscreentimeexpirationlabelaccessoryview",
+  "name": "Screen Time Blocked Dot Opacity (Extra)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Icons",
+  "description": "Adjusts opacity of Screen Time Blocked Dot (SBIconBlockedForScreenTimeExpirationLabelAccessoryView) when present.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Screen Time Blocked Dot Opacity (Extra)",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "key": "alpha",
+      "title": "Opacity (%)",
+      "kind": "slider",
+      "default": 80,
+      "min": 0,
+      "max": 100,
+      "step": 5
+    }
+  ]
+}

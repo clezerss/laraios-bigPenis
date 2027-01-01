@@ -1,0 +1,25 @@
+{
+  "id": "com.aura.a.extra.sbhomescreenbutton",
+  "name": "Home Screen Button Opacity (Extra)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Home Screen",
+  "description": "Adjusts opacity of Home Screen Button (SBHomeScreenButton) when present.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Home Screen Button Opacity (Extra)",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "key": "alpha",
+      "title": "Opacity (%)",
+      "kind": "slider",
+      "default": 80,
+      "min": 0,
+      "max": 100,
+      "step": 5
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h.extra.sbiconbetalabelaccessoryview",
+  "name": "Hide Beta Dot View (Extra)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Icons",
+  "description": "Hides Beta Dot View (SBIconBetaLabelAccessoryView) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Beta Dot View (Extra)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

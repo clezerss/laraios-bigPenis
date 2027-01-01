@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hk.uistatusbarforegroundviewsethidden",
+  "name": "Hide Status Bar Foreground Extra",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Status Bar",
+  "description": "Hook-based tweak: Hide Status Bar Foreground Extra (_UIStatusBarForegroundView setHidden:). Lightweight setter hook.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Status Bar Foreground Extra",
+      "kind": "switch",
+      "default": false
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h.extra.sbiconrecentlyupdatedlabelaccessoryview",
+  "name": "Hide Recently Updated Dot View (Extra)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Icons",
+  "description": "Hides Recently Updated Dot View (SBIconRecentlyUpdatedLabelAccessoryView) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Recently Updated Dot View (Extra)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

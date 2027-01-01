@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h2.ccuimodulecontainerview",
+  "name": "Hide CC Module Container View (Extra2)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Control Center",
+  "description": "Hides CC Module Container View (CCUIModuleContainerView) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide CC Module Container View (Extra2)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

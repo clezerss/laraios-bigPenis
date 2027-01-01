@@ -1,0 +1,25 @@
+{
+  "id": "com.aura.a.extra.uistatusbarwifiitem",
+  "name": "Wi-Fi Status Item Opacity (Extra)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Status Bar",
+  "description": "Adjusts opacity of Wi-Fi Status Item (_UIStatusBarWifiItem) when present.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Wi-Fi Status Item Opacity (Extra)",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "key": "alpha",
+      "title": "Opacity (%)",
+      "kind": "slider",
+      "default": 80,
+      "min": 0,
+      "max": 100,
+      "step": 5
+    }
+  ]
+}

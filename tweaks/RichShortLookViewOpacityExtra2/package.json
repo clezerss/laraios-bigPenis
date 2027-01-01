@@ -1,0 +1,25 @@
+{
+  "id": "com.aura.a2.ncnotificationrichshortlookview",
+  "name": "Rich Short Look View Opacity (Extra2)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Notifications",
+  "description": "Adjusts opacity of Rich Short Look View (NCNotificationRichShortLookView) when present.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Rich Short Look View Opacity (Extra2)",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "key": "alpha",
+      "title": "Opacity (%)",
+      "kind": "slider",
+      "default": 70,
+      "min": 0,
+      "max": 100,
+      "step": 5
+    }
+  ]
+}

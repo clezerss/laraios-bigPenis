@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h2.uistackedimagecontainerview",
+  "name": "Hide Stacked Image Container (Extra2)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "System",
+  "description": "Hides Stacked Image Container (_UIStackedImageContainerView) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Stacked Image Container (Extra2)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

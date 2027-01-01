@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hook.noiconbadge",
+  "name": "No Icon Badge Hook",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Icons",
+  "description": "Forces icon badge alpha to 0.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable No Icon Badge Hook",
+      "kind": "switch",
+      "default": false
+    }
+  ]
+}

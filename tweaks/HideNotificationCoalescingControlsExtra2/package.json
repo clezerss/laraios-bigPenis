@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h2.ncnotificationlistcoalescingcontrolscell",
+  "name": "Hide Notification Coalescing Controls (Extra2)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Notifications",
+  "description": "Hides Notification Coalescing Controls (NCNotificationListCoalescingControlsCell) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Notification Coalescing Controls (Extra2)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

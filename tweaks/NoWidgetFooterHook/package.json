@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hook.nowidgetfooter",
+  "name": "No Widget Footer Hook",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Widgets",
+  "description": "Hides widget footer via hook.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable No Widget Footer Hook",
+      "kind": "switch",
+      "default": false
+    }
+  ]
+}

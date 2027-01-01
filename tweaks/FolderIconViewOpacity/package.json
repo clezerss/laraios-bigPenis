@@ -1,0 +1,25 @@
+{
+  "id": "com.aura.alpha.sbfoldericonview",
+  "name": "Folder Icon View Opacity",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Folders",
+  "description": "Adjust opacity of Folder Icon View (SBFolderIconView).",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Folder Icon View Opacity",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "key": "alpha",
+      "title": "Opacity (%)",
+      "kind": "slider",
+      "default": 100,
+      "min": 0,
+      "max": 100,
+      "step": 5
+    }
+  ]
+}

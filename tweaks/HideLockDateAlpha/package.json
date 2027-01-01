@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hk.sbflockscreendateviewsetalpha",
+  "name": "Hide Lock Date Alpha",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Lock Screen",
+  "description": "Hook-based tweak: Hide Lock Date Alpha (SBFLockScreenDateView setAlpha:). Lightweight setter hook.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Lock Date Alpha",
+      "kind": "switch",
+      "default": false
+    }
+  ]
+}

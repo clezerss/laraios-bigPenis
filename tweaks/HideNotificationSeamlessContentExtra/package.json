@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h.extra.ncnotificationseamlesscontentview",
+  "name": "Hide Notification Seamless Content (Extra)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Notifications",
+  "description": "Hides Notification Seamless Content (NCNotificationSeamlessContentView) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Notification Seamless Content (Extra)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

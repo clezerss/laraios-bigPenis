@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hk.uigrabbersetalpha",
+  "name": "Grabber Alpha Hook",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "System",
+  "description": "Hook-based tweak: Grabber Alpha Hook (_UIGrabber setAlpha:). Lightweight setter hook.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Grabber Alpha Hook",
+      "kind": "switch",
+      "default": false
+    }
+  ]
+}

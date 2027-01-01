@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h2.uislider",
+  "name": "Hide Slider View (Extra2)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "System",
+  "description": "Hides Slider View (UISlider) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Slider View (Extra2)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

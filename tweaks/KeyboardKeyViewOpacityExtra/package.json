@@ -1,0 +1,25 @@
+{
+  "id": "com.aura.a.extra.uikbkeyview",
+  "name": "Keyboard Key View Opacity (Extra)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Keyboard",
+  "description": "Adjusts opacity of Keyboard Key View (UIKBKeyView) when present.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Keyboard Key View Opacity (Extra)",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "key": "alpha",
+      "title": "Opacity (%)",
+      "kind": "slider",
+      "default": 80,
+      "min": 0,
+      "max": 100,
+      "step": 5
+    }
+  ]
+}

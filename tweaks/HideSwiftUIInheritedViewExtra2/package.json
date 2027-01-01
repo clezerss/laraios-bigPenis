@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h2.ttc7swiftuip33a34643117f00277b93debab70ec0697116uiinheritedview",
+  "name": "Hide SwiftUI Inherited View (Extra2)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "System",
+  "description": "Hides SwiftUI Inherited View (_TtC7SwiftUIP33_A34643117F00277B93DEBAB70EC0697116_UIInheritedView) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide SwiftUI Inherited View (Extra2)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

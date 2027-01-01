@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.h.extra.uinavigationbarlargetitleview",
+  "name": "Hide Large Title View (Extra)",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "System",
+  "description": "Hides Large Title View (_UINavigationBarLargeTitleView) when present. Safe no-op if absent.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Large Title View (Extra)",
+      "kind": "switch",
+      "default": true
+    }
+  ]
+}

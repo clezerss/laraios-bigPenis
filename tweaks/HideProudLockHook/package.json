@@ -1,0 +1,16 @@
+{
+  "id": "com.aura.hk.sbuiproudlockiconviewsethidden",
+  "name": "Hide Proud Lock Hook",
+  "version": "1.0.0",
+  "author": "Aura",
+  "section": "Lock Screen",
+  "description": "Hook-based tweak: Hide Proud Lock Hook (SBUIProudLockIconView setHidden:). Lightweight setter hook.",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "Enable Hide Proud Lock Hook",
+      "kind": "switch",
+      "default": false
+    }
+  ]
+}
