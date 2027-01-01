@@ -1,6 +1,6 @@
-// CatPaw Island - stylized cat paw animation on app launch.
-// Paw comes from top (island area), drops down, grabs, pulls up, disappears, then app opens.
-log("CatPawIsland loading on", device.model);
+// CatPaw Island v1.1 - Home Screen app launch paw animation.
+// Robust: test-on-load, multiple hook attempts, detailed logs, safe cleanup.
+log("[CatPaw] loading on " + device.model + " iOS " + device.system);
 
 let on = true;
 let busy = false;
@@ -15,10 +15,22 @@ function screenH() { try { return Number(device.height) || 844; } catch(e) { ret
 function findWindow() {
   try {
     const app = cls("UIApplication").sharedApplication();
-    if (!app) return null;
+    if (!app) { log("[CatPaw] no UIApplication"); return null; }
     try { const kw = app.keyWindow(); if (kw) return kw; } catch (e) {}
-    try { const wins = app.windows(); if (wins && wins.count && wins.count() > 0) return wins.objectAtIndex_(0); } catch (e) {}
-  } catch (e) {}
+    try {
+      const wins = app.windows();
+      if (wins && wins.count) {
+        const c = Number(wins.count());
+        for (let i = c - 1; i >= 0; i--) {
+          try {
+            const w = wins.objectAtIndex_(i);
+            if (w && !w.isHidden()) return w;
+          } catch(e) {}
+        }
+        if (c > 0) return wins.objectAtIndex_(0);
+      }
+    } catch (e) {}
+  } catch (e) { log("[CatPaw] findWindow err " + e); }
   return null;
 }
 
@@ -30,77 +42,67 @@ function makeView(frame, color, radius) {
     if (radius) {
       try { const l = v.layer(); l.setCornerRadius_(radius); l.setMasksToBounds_(1); } catch(e) {}
     }
+    try { v.setUserInteractionEnabled_(0); } catch(e) {}
     return v;
   } catch (e) { return null; }
 }
 
 function cleanupPaw() {
-  for (const v of pawParts) {
-    try { if (v) v.removeFromSuperview(); } catch(e) {}
-  }
+  for (const v of pawParts) { try { if (v) v.removeFromSuperview(); } catch(e) {} }
   pawParts = [];
-  if (island) {
-    try { island.removeFromSuperview(); } catch(e) {}
-    island = null;
-  }
+  if (island) { try { island.removeFromSuperview(); } catch(e) {} island = null; }
 }
 
 function animatePaw(then) {
   try {
-    if (busy) { if (then) then(); return; }
+    if (busy) { log("[CatPaw] busy, skip"); if (then) then(); return; }
+    if (!on || !bool("enabled")) { if (then) then(); return; }
     busy = true;
     const win = findWindow();
-    if (!win) { busy = false; if (then) then(); return; }
+    if (!win) { log("[CatPaw] no window found"); busy = false; if (then) then(); return; }
 
-    const size = num("pawSize", 64);
-    const total = Math.max(300, num("speed", 650));
+    const size = num("pawSize", 72);
+    const total = Math.max(400, num("speed", 900));
     const sw = screenW();
     const sh = screenH();
     const topY = 10;
     const islandW = 126;
     const islandH = 36;
     const centerX = sw / 2;
-    const grabY = Math.min(sh * 0.45, 360);
+    const grabY = Math.min(sh * 0.42, 340);
     const pawX = centerX - size / 2;
 
-    const black = cls("UIColor").blackColor();
-    const pink = cls("UIColor").colorWithRed_green_blue_alpha_(1.0, 0.75, 0.82, 1.0);
-    const darkPink = cls("UIColor").colorWithRed_green_blue_alpha_(0.95, 0.55, 0.65, 1.0);
+    const pink = cls("UIColor").colorWithRed_green_blue_alpha_(1.0, 0.78, 0.84, 1.0);
+    const darkPink = cls("UIColor").colorWithRed_green_blue_alpha_(0.93, 0.56, 0.66, 1.0);
     const white = cls("UIColor").whiteColor();
+    const black = cls("UIColor").blackColor();
 
-    // island pill
     if (bool("showIsland")) {
       island = makeView([centerX - islandW/2, topY, islandW, islandH], black, islandH/2);
       if (island) {
-        try { island.setAlpha_(0.98); } catch(e) {}
-        try { const l = island.layer(); l.setBorderWidth_(0.5); l.setBorderColor_(cls("UIColor").colorWithWhite_alpha_(1,0.15).CGColor()); } catch(e) {}
+        try { island.setAlpha_(0.96); } catch(e) {}
         try { win.addSubview_(island); } catch(e) {}
       }
     }
 
-    // Paw parts: arm + pad + 4 toes + tiny claws
     const arm = makeView([centerX - size*0.22, -size, size*0.44, size*1.1], pink, size*0.18);
     const pad = makeView([pawX, -size, size, size*0.85], pink, size*0.28);
-    const toeW = size*0.22;
-    const toeH = size*0.26;
-    const toeYoff = -size - toeH*0.45;
+    const toeW = size*0.22, toeH = size*0.26, toeYoff = -size - toeH*0.45;
     const toe1 = makeView([pawX + size*0.05, toeYoff, toeW, toeH], pink, toeW/2);
     const toe2 = makeView([pawX + size*0.28, toeYoff - size*0.06, toeW, toeH], pink, toeW/2);
     const toe3 = makeView([pawX + size*0.52, toeYoff - size*0.06, toeW, toeH], pink, toeW/2);
     const toe4 = makeView([pawX + size*0.74, toeYoff, toeW, toeH], pink, toeW/2);
-    // inner pad
     const inner = makeView([pawX + size*0.25, -size + size*0.35, size*0.5, size*0.35], darkPink, size*0.14);
-    // small toe beans
     const b1 = makeView([pawX + size*0.10, toeYoff + size*0.06, size*0.12, size*0.10], darkPink, size*0.05);
     const b2 = makeView([pawX + size*0.33, toeYoff - size*0.01, size*0.12, size*0.10], darkPink, size*0.05);
     const b3 = makeView([pawX + size*0.57, toeYoff - size*0.01, size*0.12, size*0.10], darkPink, size*0.05);
     const b4 = makeView([pawX + size*0.79, toeYoff + size*0.06, size*0.12, size*0.10], darkPink, size*0.05);
 
-    const parts = [arm, pad, toe1, toe2, toe3, toe4, inner, b1,b2,b3,b4].filter(Boolean);
+    const parts = [arm,pad,toe1,toe2,toe3,toe4,inner,b1,b2,b3,b4].filter(Boolean);
     pawParts = parts;
     for (const p of parts) { try { win.addSubview_(p); } catch(e) {} }
+    log("[CatPaw] paw created, parts=" + parts.length);
 
-    // helper to move whole paw by top-left of pad
     function placePaw(px, py, squeeze) {
       const s = squeeze ? 0.88 : 1.0;
       const wPad = size * s;
@@ -122,118 +124,99 @@ function animatePaw(then) {
       try { if (b4) b4.setFrame_([baseX + wPad*0.79, baseY - hPad*0.16, wPad*0.12, hPad*0.12]); } catch(e) {}
     }
 
-    // small "grabbed app" square
-    const appSquare = makeView([centerX - 22, grabY + size*0.4, 44, 44], white, 10);
-    if (appSquare) {
-      try { appSquare.setAlpha_(0); } catch(e) {}
-      try { const l = appSquare.layer(); l.setBorderWidth_(1); l.setBorderColor_(cls("UIColor").colorWithWhite_alpha_(0.9,0.5).CGColor()); } catch(e) {}
-      try { win.addSubview_(appSquare); pawParts.push(appSquare); } catch(e) {}
-    }
+    const appSquare = makeView([centerX - 24, grabY + size*0.4, 48, 48], white, 12);
+    if (appSquare) { try { appSquare.setAlpha_(0); win.addSubview_(appSquare); pawParts.push(appSquare); } catch(e) {} }
 
-    // Animation phases
     const tDown = total * 0.35;
     const tGrab = total * 0.15;
     const tUp = total * 0.35;
-    const tFade = total * 0.15;
-    const stepsDown = 10;
-    const stepsUp = 10;
+    const stepsDown = 12;
+    const stepsUp = 12;
 
-    // phase 1: come down from top
     for (let i = 0; i <= stepsDown; i++) {
       ((step) => after((tDown/1000) * (step/stepsDown), () => {
-        const p = step/stepsDown;
-        // ease out
-        const e = 1 - Math.pow(1-p, 3);
+        const p = step/stepsDown; const e = 1 - Math.pow(1-p, 3);
         const y = (-size) + (grabY - (-size)) * e;
         placePaw(pawX, y, false);
       }))(i);
     }
 
-    // phase 2: grab (squeeze + show app square)
     after((tDown/1000) + 0.02, () => {
       placePaw(pawX, grabY, true);
-      try { if (appSquare) { appSquare.setFrame_([centerX-22, grabY + size*0.45, 44, 44]); appSquare.setAlpha_(0.95); } } catch(e) {}
-      try { if (island) { island.setFrame_([centerX - (islandW+20)/2, topY, islandW+20, islandH+4]); } } catch(e) {}
+      try { if (appSquare) { appSquare.setFrame_([centerX-24, grabY + size*0.45, 48, 48]); appSquare.setAlpha_(0.95); } } catch(e) {}
+      log("[CatPaw] grab");
     });
-    after((tDown/1000) + (tGrab/1000) * 0.6, () => {
-      placePaw(pawX, grabY, false);
-    });
+    after((tDown/1000) + (tGrab/1000) * 0.6, () => { placePaw(pawX, grabY, false); });
 
-    // phase 3: pull up into island
     for (let i = 0; i <= stepsUp; i++) {
       ((step) => after((tDown/1000) + (tGrab/1000) + (tUp/1000) * (step/stepsUp), () => {
-        const p = step/stepsUp;
-        const e = p*p*p; // ease in
-        const y = grabY + ((-size*1.2) - grabY) * e;
+        const p = step/stepsUp; const e2 = p*p*p;
+        const y = grabY + ((-size*1.2) - grabY) * e2;
         placePaw(pawX, y, false);
         try {
           if (appSquare) {
-            const ay = (grabY + size*0.45) + ((topY + 6) - (grabY + size*0.45)) * e;
-            const as = 44 + (16 - 44) * e;
+            const ay = (grabY + size*0.45) + ((topY + 6) - (grabY + size*0.45)) * e2;
+            const as = 48 + (16 - 48) * e2;
             appSquare.setFrame_([centerX - as/2, ay, as, as]);
             appSquare.setAlpha_(0.95 * (1 - p*0.8));
-          }
-        } catch(e) {}
-        try {
-          if (island) {
-            const iw = (islandW+20) - 20 * e;
-            const ih = (islandH+4) - 4 * e;
-            island.setFrame_([centerX - iw/2, topY, iw, ih]);
           }
         } catch(e) {}
       }))(i);
     }
 
-    // phase 4: fade/cleanup
     after((total/1000), () => {
       try { if (appSquare) appSquare.setAlpha_(0); } catch(e) {}
       cleanupPaw();
       busy = false;
+      log("[CatPaw] done");
       if (then) then();
     });
 
-    // safety cleanup
-    after((total/1000) + 0.5, () => { if (busy) { cleanupPaw(); busy=false; if (then) then(); } });
+    after((total/1000) + 0.8, () => { if (busy) { cleanupPaw(); busy=false; log("[CatPaw] safety cleanup"); if (then) then(); } });
   } catch (e) {
-    log("CatPaw anim error", e);
-    cleanupPaw();
-    busy = false;
-    if (then) then();
+    log("[CatPaw] anim error " + e);
+    cleanupPaw(); busy = false; if (then) then();
   }
 }
 
-function shouldAnimate() {
-  return on && bool("enabled");
+function trigger(reason) {
+  log("[CatPaw] trigger: " + reason);
+  if (!on || !bool("enabled")) return;
+  if (busy) return;
+  animatePaw(null);
 }
 
-onSwitch(s => { on = s; if (!on) { cleanupPaw(); busy=false; } });
-onPrefs(() => {});
+onSwitch(s => { on = s; if (!on) { cleanupPaw(); busy=false; } log("[CatPaw] switch " + s); });
+onPrefs(() => { log("[CatPaw] prefs updated"); });
 
-// Hook icon launch
-try {
-  hook("SBUIController", "activateApplication:fromIcon:location:activationSettings:actions:", (self, orig, app, icon, loc, settings, actions) => {
-    try {
-      if (!shouldAnimate() || busy || !bool("delayLaunch")) {
-        if (shouldAnimate() && !busy) animatePaw(null); // visual only
-        return orig(app, icon, loc, settings, actions);
-      }
-      animatePaw(() => {
-        try { orig(app, icon, loc, settings, actions); } catch(e) { log("CatPaw launch err", e); }
-      });
-      return; // delay original
-    } catch (e) {
-      return orig(app, icon, loc, settings, actions);
-    }
-  });
-} catch (e) { log("CatPaw hook1 unavailable", e); }
+// Test animation on load
+after(2.0, () => {
+  if (bool("testOnLoad")) {
+    log("[CatPaw] testOnLoad fired");
+    trigger("testOnLoad");
+  }
+});
 
-try {
-  hook("SBMainWorkspace", "systemService:handleOpenApplicationRequest:withCompletion:", (self, orig, svc, req, completion) => {
-    try {
-      if (shouldAnimate() && !busy) animatePaw(null);
-    } catch(e) {}
-    return orig(svc, req, completion);
-  });
-} catch (e) { /* optional */ }
+// Hook attempts (multiple selectors for different iOS versions)
+function tryHook(clsName, sel, label) {
+  try {
+    hook(clsName, sel, (self, orig, ...args) => {
+      try { trigger(label); } catch(e) { log("[CatPaw] hook trigger err " + e); }
+      return orig(...args);
+    });
+    log("[CatPaw] hooked " + clsName + " " + sel);
+    return true;
+  } catch (e) {
+    log("[CatPaw] hook fail " + clsName + " " + sel + " :: " + e);
+    return false;
+  }
+}
 
-log("CatPawIsland ready");
+// Common SpringBoard app-launch selectors
+tryHook("SBIconView", "activateWithEvent:", "iconView.activate");
+tryHook("SBIconView", "didTapIconView:", "iconView.didTap");
+tryHook("SBIconManager", "iconTapped:", "iconManager.iconTapped");
+tryHook("SBUIController", "activateApplication:fromIcon:location:activationSettings:actions:", "uiController.activate");
+tryHook("SBUIController", "activateApplication:fromIcon:location:activationSettings:animating:completion:", "uiController.activate+completion");
+
+log("[CatPaw] ready (hooks installed, waiting)");

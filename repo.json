@@ -5,42 +5,12 @@
   {
    "id": "com.aura.catpawisland",
    "name": "CatPaw Island",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "author": "Aura",
-   "description": "Premium animation: when you tap an app, a cat paw comes out of the Dynamic Island, grabs the app and pulls it up, then the app opens.",
+   "description": "Анимация лапы кота на Home Screen: при нажатии на иконку лапа вылезает сверху, хватает и тянет в Dynamic Island, потом исчезает.",
    "section": "Premium",
-   "file": "packages/com.aura.catpawisland-1.0.0.json",
-   "sha256": "81e370479cdec054b1c5e34f6348a9a9565bff72315e8eae0b0d64fddcbfea2a"
-  },
-  {
-   "id": "com.aura.duomode",
-   "name": "DuoMode Premium",
-   "version": "1.0.0",
-   "author": "Aura",
-   "description": "iPhone Duo-inspired premium mode for all iPhones: dock/status bar/home bar polish, Dynamic Island pill, clean layout. Lots of settings.",
-   "section": "Premium",
-   "file": "packages/com.aura.duomode-1.0.0.json",
-   "sha256": "fbd5115d6d83f5725c51c8a5d3915bc89e8865e212dab8b18c193001c0b8f8bc"
-  },
-  {
-   "id": "com.aura.dynamicnotch",
-   "name": "DynamicNotch",
-   "version": "1.0.0",
-   "author": "Aura",
-   "description": "Dynamic Island-style pill for all iPhones (including notch models). Shows app launch/name pulse and adapts size by device. Premium settings.",
-   "section": "Premium",
-   "file": "packages/com.aura.dynamicnotch-1.0.0.json",
-   "sha256": "863f1eaa01eb633f7a9cca11a2e7d7f58bb273ac54b1a46bf75b8e61aa9cb249"
-  },
-  {
-   "id": "com.aura.macosmode",
-   "name": "MacOSMode Premium",
-   "version": "1.0.0",
-   "author": "Aura",
-   "description": "Mac-inspired premium mode for iPhone: top menu bar pill, clean dock, hidden clutter, desktop-like feel. Best-effort with lots of settings.",
-   "section": "Premium",
-   "file": "packages/com.aura.macosmode-1.0.0.json",
-   "sha256": "e9fce1a22ab9651882a8346a7b019586ec357a3c153110aa6446c89b7d31623f"
+   "file": "packages/com.aura.catpawisland-1.1.0.json",
+   "sha256": "244944c59db98b6444a1e773c5761000b76f90361f0033694bdbeb7e3dc28515"
   }
  ]
 }
