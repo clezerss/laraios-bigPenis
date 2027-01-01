@@ -1,0 +1,15 @@
+{
+  "repoName": "Aura Lara Premium",
+  "author": "Aura",
+  "tweaks": [
+    {
+      "id": "com.aura.lara.duocatpremium",
+      "name": "Duo Cat Premium",
+      "description": "Premium Lara script: safe cleanup, prefs, Duo/Mac mode toggles, DynamicNotch/CatPaw demo logic (RemoteCall bridge-limited).",
+      "version": "1.0.1",
+      "symbol": "pawprint.fill",
+      "author": "Aura",
+      "scriptURL": "https://raw.githubusercontent.com/clezerss/laraios-bigPenis/master/DuoCatPremium.js"
+    }
+  ]
+}
