@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.hook.noswitchertitle",
+ "name": "No Switcher Title Hook",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hides switcher title view.",
+ "section": "System",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable No Switcher Title Hook",
+   "kind": "switch",
+   "default": false
+  }
+ ],
+ "script": "// No Switcher Title Hook - Hides switcher title view.\nlet on = true;\nhook(\"SBFluidSwitcherTitleView\", \"setAlpha:\", (self, orig, ...args) => {\n  try {\n    if (on && !!pref(\"enabled\")) { return orig(0); }\n  } catch (e) {}\n  return orig(...args);\n});\nonSwitch(s => { on = s; });\nonPrefs(() => {});\nlog(\"No Switcher Title Hook loaded\");\n"
+}

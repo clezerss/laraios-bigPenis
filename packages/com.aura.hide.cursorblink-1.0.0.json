@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.hide.cursorblink",
+ "name": "Hide Cursor View",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hides text cursor/caret view (visual only).",
+ "section": "System",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable Hide Cursor View",
+   "kind": "switch",
+   "default": true
+  }
+ ],
+ "script": "// Hide Cursor View - Hides text cursor/caret view (visual only).\nconst TARGETS = [\"UITextSelectionCaretView\"];\nfunction apply(on) {\n  const hide = on && !!pref(\"enabled\");\n  for (const name of TARGETS) {\n    for (const v of views(name)) {\n      try { whenGone(v, \"setHidden:\", 0); if (v.isHidden() !== hide) v.setHidden_(hide); } catch (e) {}\n    }\n  }\n}\nlet on = true; apply(on); every(5, () => apply(on)); onPrefs(() => apply(on)); onSwitch(s => { on = s; apply(on); });\nlog(\"Hide Cursor View loaded\");\n"
+}

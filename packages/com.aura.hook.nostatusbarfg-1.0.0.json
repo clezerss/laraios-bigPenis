@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.hook.nostatusbarfg",
+ "name": "No Status Bar Foreground Hook",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Forces status bar foreground alpha to 0.",
+ "section": "Status Bar",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable No Status Bar Foreground Hook",
+   "kind": "switch",
+   "default": false
+  }
+ ],
+ "script": "// No Status Bar Foreground Hook - Forces status bar foreground alpha to 0.\nlet on = true;\nhook(\"_UIStatusBarForegroundView\", \"setAlpha:\", (self, orig, ...args) => {\n  try {\n    if (on && !!pref(\"enabled\")) { return orig(0); }\n  } catch (e) {}\n  return orig(...args);\n});\nonSwitch(s => { on = s; });\nonPrefs(() => {});\nlog(\"No Status Bar Foreground Hook loaded\");\n"
+}

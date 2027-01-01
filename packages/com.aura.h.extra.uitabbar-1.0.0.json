@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.h.extra.uitabbar",
+ "name": "Hide Tab Bar (Extra)",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hides Tab Bar (UITabBar) when present. Safe no-op if absent.",
+ "section": "System",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable Hide Tab Bar (Extra)",
+   "kind": "switch",
+   "default": true
+  }
+ ],
+ "script": "// Hide Tab Bar (Extra) - Hides Tab Bar (UITabBar) when present. Safe no-op if absent.\nconst TARGETS = [\"UITabBar\"];\nfunction apply(on) {\n  const hide = on && !!pref(\"enabled\");\n  for (const name of TARGETS) {\n    for (const v of views(name)) {\n      try { whenGone(v, \"setHidden:\", 0); if (v.isHidden() !== hide) v.setHidden_(hide); } catch (e) {}\n    }\n  }\n}\nlet on = true; apply(on); every(5, () => apply(on)); onPrefs(() => apply(on)); onSwitch(s => { on = s; apply(on); });\nlog(\"Hide Tab Bar (Extra) loaded\");\n"
+}

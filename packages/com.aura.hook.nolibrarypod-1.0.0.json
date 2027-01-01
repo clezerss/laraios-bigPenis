@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.hook.nolibrarypod",
+ "name": "No Library Pod Hook",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hides App Library pod view via hook.",
+ "section": "App Library",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable No Library Pod Hook",
+   "kind": "switch",
+   "default": false
+  }
+ ],
+ "script": "// No Library Pod Hook - Hides App Library pod view via hook.\nlet on = true;\nhook(\"SBHLibraryPodView\", \"setHidden:\", (self, orig, ...args) => {\n  try {\n    if (on && !!pref(\"enabled\")) { return orig(1); }\n  } catch (e) {}\n  return orig(...args);\n});\nonSwitch(s => { on = s; });\nonPrefs(() => {});\nlog(\"No Library Pod Hook loaded\");\n"
+}

@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.h.extra.uikeyboardpredictionview",
+ "name": "Hide Keyboard Prediction View (Extra)",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hides Keyboard Prediction View (UIKeyboardPredictionView) when present. Safe no-op if absent.",
+ "section": "Keyboard",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable Hide Keyboard Prediction View (Extra)",
+   "kind": "switch",
+   "default": true
+  }
+ ],
+ "script": "// Hide Keyboard Prediction View (Extra) - Hides Keyboard Prediction View (UIKeyboardPredictionView) when present. Safe no-op if absent.\nconst TARGETS = [\"UIKeyboardPredictionView\"];\nfunction apply(on) {\n  const hide = on && !!pref(\"enabled\");\n  for (const name of TARGETS) {\n    for (const v of views(name)) {\n      try { whenGone(v, \"setHidden:\", 0); if (v.isHidden() !== hide) v.setHidden_(hide); } catch (e) {}\n    }\n  }\n}\nlet on = true; apply(on); every(5, () => apply(on)); onPrefs(() => apply(on)); onSwitch(s => { on = s; apply(on); });\nlog(\"Hide Keyboard Prediction View (Extra) loaded\");\n"
+}

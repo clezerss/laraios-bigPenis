@@ -1,0 +1,21 @@
+{
+ "id": "com.aura.hook.nodockbounce",
+ "name": "No Dock Bounce",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Disables dock bounce animation (best-effort).",
+ "section": "Dock",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable No Dock Bounce",
+   "kind": "switch",
+   "default": false
+  },
+  {
+   "kind": "note",
+   "title": "Best-effort."
+  }
+ ],
+ "script": "// No Dock Bounce - Disables dock bounce animation (best-effort).\n// Lightweight hook: returns a constant when enabled. No per-frame work.\nlet on = true;\nhook(\"SBDockView\", \"setDockListOffset:\", (self, orig, ...args) => {\n  try {\n    if (on && !!pref(\"enabled\")) return orig(0);\n  } catch (e) {}\n  return orig(...args);\n});\nonSwitch(s => { on = s; });\nonPrefs(() => {});\nlog(\"No Dock Bounce loaded\");\n"
+}

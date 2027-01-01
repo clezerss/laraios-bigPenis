@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.hide.screenshotpreview",
+ "name": "Hide Screenshot Preview",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hides the screenshot floating preview thumbnail.",
+ "section": "System",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable Hide Screenshot Preview",
+   "kind": "switch",
+   "default": true
+  }
+ ],
+ "script": "// Hide Screenshot Preview - Hides the screenshot floating preview thumbnail.\n// Safe: uses views() only, no heavy hooks, re-applies every 5s for newly created views.\nconst TARGETS = [\"_SSScreenshotContainerView\"];\nfunction apply(on) {\n  const hide = on && !!pref(\"enabled\");\n  for (const name of TARGETS) {\n    for (const v of views(name)) {\n      try {\n        whenGone(v, \"setHidden:\", 0);\n        if (v.isHidden() !== hide) v.setHidden_(hide);\n      } catch (e) {}\n    }\n  }\n}\nlet on = true;\napply(on);\nevery(5, () => apply(on));\nonPrefs(() => apply(on));\nonSwitch(s => { on = s; apply(on); });\nlog(\"Hide Screenshot Preview loaded\");\n"
+}

@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.h2.ncnotificationlistcoalescingheadercell",
+ "name": "Hide Notification Coalescing Header (Extra2)",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hides Notification Coalescing Header (NCNotificationListCoalescingHeaderCell) when present. Safe no-op if absent.",
+ "section": "Notifications",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable Hide Notification Coalescing Header (Extra2)",
+   "kind": "switch",
+   "default": true
+  }
+ ],
+ "script": "// Hide Notification Coalescing Header (Extra2)\nconst TARGETS=[\"NCNotificationListCoalescingHeaderCell\"];\nfunction apply(on){ const hide=on&&!!pref(\"enabled\"); for(const n of TARGETS){ for(const v of views(n)){ try{ whenGone(v,\"setHidden:\",0); if(v.isHidden()!==hide) v.setHidden_(hide); }catch(e){} } } }\nlet on=true; apply(on); every(5,()=>apply(on)); onPrefs(()=>apply(on)); onSwitch(s=>{on=s;apply(on);});\nlog(\"Hide Notification Coalescing Header (Extra2) loaded\");\n"
+}

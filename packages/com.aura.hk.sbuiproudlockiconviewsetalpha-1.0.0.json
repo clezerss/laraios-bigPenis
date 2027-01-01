@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.hk.sbuiproudlockiconviewsetalpha",
+ "name": "Proud Lock Alpha Hook",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hook-based tweak: Proud Lock Alpha Hook (SBUIProudLockIconView setAlpha:). Lightweight setter hook.",
+ "section": "Lock Screen",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable Proud Lock Alpha Hook",
+   "kind": "switch",
+   "default": false
+  }
+ ],
+ "script": "// Proud Lock Alpha Hook - Hook-based tweak: Proud Lock Alpha Hook (SBUIProudLockIconView setAlpha:). Lightweight setter hook.\nlet on = true;\nhook(\"SBUIProudLockIconView\", \"setAlpha:\", (self, orig, ...args) => {\n  try { if (on && !!pref(\"enabled\")) { return orig(0); } } catch (e) {}\n  return orig(...args);\n});\nonSwitch(s => { on = s; }); onPrefs(() => {});\nlog(\"Proud Lock Alpha Hook loaded\");\n"
+}

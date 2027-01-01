@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.h.extra.uibarbackground",
+ "name": "Hide Bar Background (Extra)",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hides Bar Background (_UIBarBackground) when present. Safe no-op if absent.",
+ "section": "System",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable Hide Bar Background (Extra)",
+   "kind": "switch",
+   "default": true
+  }
+ ],
+ "script": "// Hide Bar Background (Extra) - Hides Bar Background (_UIBarBackground) when present. Safe no-op if absent.\nconst TARGETS = [\"_UIBarBackground\"];\nfunction apply(on) {\n  const hide = on && !!pref(\"enabled\");\n  for (const name of TARGETS) {\n    for (const v of views(name)) {\n      try { whenGone(v, \"setHidden:\", 0); if (v.isHidden() !== hide) v.setHidden_(hide); } catch (e) {}\n    }\n  }\n}\nlet on = true; apply(on); every(5, () => apply(on)); onPrefs(() => apply(on)); onSwitch(s => { on = s; apply(on); });\nlog(\"Hide Bar Background (Extra) loaded\");\n"
+}

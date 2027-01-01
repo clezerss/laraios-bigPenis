@@ -1,0 +1,21 @@
+{
+ "id": "com.aura.noiconscaleonpress",
+ "name": "No Icon Press Scale",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Keeps icons from shrinking when pressed (best-effort).",
+ "section": "Icons",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable No Icon Press Scale",
+   "kind": "switch",
+   "default": false
+  },
+  {
+   "kind": "note",
+   "title": "Best-effort; visual only."
+  }
+ ],
+ "script": "// No Icon Press Scale - Keeps icons from shrinking when pressed (best-effort).\n// Lightweight hook: returns a constant when enabled. No per-frame work.\nlet on = true;\nhook(\"SBIconView\", \"_applyIconImageAlpha:active:\", (self, orig, ...args) => {\n  try {\n    if (on && !!pref(\"enabled\")) return orig(args[0], 0);\n  } catch (e) {}\n  return orig(...args);\n});\nonSwitch(s => { on = s; });\nonPrefs(() => {});\nlog(\"No Icon Press Scale loaded\");\n"
+}

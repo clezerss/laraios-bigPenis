@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.hook.nohomebarhook",
+ "name": "No Home Bar Hook",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Forces home bar alpha to 0 via hook.",
+ "section": "System",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable No Home Bar Hook",
+   "kind": "switch",
+   "default": false
+  }
+ ],
+ "script": "// No Home Bar Hook - Forces home bar alpha to 0 via hook.\nlet on = true;\nhook(\"MTLumaDodgePillView\", \"setAlpha:\", (self, orig, ...args) => {\n  try {\n    if (on && !!pref(\"enabled\")) { return orig(0); }\n  } catch (e) {}\n  return orig(...args);\n});\nonSwitch(s => { on = s; });\nonPrefs(() => {});\nlog(\"No Home Bar Hook loaded\");\n"
+}

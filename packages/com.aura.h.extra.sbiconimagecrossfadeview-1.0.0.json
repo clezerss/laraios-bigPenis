@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.h.extra.sbiconimagecrossfadeview",
+ "name": "Hide Icon Crossfade View (Extra)",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hides Icon Crossfade View (SBIconImageCrossfadeView) when present. Safe no-op if absent.",
+ "section": "Icons",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable Hide Icon Crossfade View (Extra)",
+   "kind": "switch",
+   "default": true
+  }
+ ],
+ "script": "// Hide Icon Crossfade View (Extra) - Hides Icon Crossfade View (SBIconImageCrossfadeView) when present. Safe no-op if absent.\nconst TARGETS = [\"SBIconImageCrossfadeView\"];\nfunction apply(on) {\n  const hide = on && !!pref(\"enabled\");\n  for (const name of TARGETS) {\n    for (const v of views(name)) {\n      try { whenGone(v, \"setHidden:\", 0); if (v.isHidden() !== hide) v.setHidden_(hide); } catch (e) {}\n    }\n  }\n}\nlet on = true; apply(on); every(5, () => apply(on)); onPrefs(() => apply(on)); onSwitch(s => { on = s; apply(on); });\nlog(\"Hide Icon Crossfade View (Extra) loaded\");\n"
+}

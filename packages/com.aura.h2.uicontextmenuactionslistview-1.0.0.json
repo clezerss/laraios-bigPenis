@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.h2.uicontextmenuactionslistview",
+ "name": "Hide Context Menu Actions List (Extra2)",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hides Context Menu Actions List (_UIContextMenuActionsListView) when present. Safe no-op if absent.",
+ "section": "System",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable Hide Context Menu Actions List (Extra2)",
+   "kind": "switch",
+   "default": true
+  }
+ ],
+ "script": "// Hide Context Menu Actions List (Extra2)\nconst TARGETS=[\"_UIContextMenuActionsListView\"];\nfunction apply(on){ const hide=on&&!!pref(\"enabled\"); for(const n of TARGETS){ for(const v of views(n)){ try{ whenGone(v,\"setHidden:\",0); if(v.isHidden()!==hide) v.setHidden_(hide); }catch(e){} } } }\nlet on=true; apply(on); every(5,()=>apply(on)); onPrefs(()=>apply(on)); onSwitch(s=>{on=s;apply(on);});\nlog(\"Hide Context Menu Actions List (Extra2) loaded\");\n"
+}

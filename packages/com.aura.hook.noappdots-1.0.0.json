@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.hook.noappdots",
+ "name": "No App Page Dots",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Forces page control to hidden via hook.",
+ "section": "Home Screen",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable No App Page Dots",
+   "kind": "switch",
+   "default": true
+  }
+ ],
+ "script": "// No App Page Dots - Forces page control to hidden via hook.\n// Lightweight hook: returns a constant when enabled. No per-frame work.\nlet on = true;\nhook(\"SBIconListPageControl\", \"setHidden:\", (self, orig, ...args) => {\n  try {\n    if (on && !!pref(\"enabled\")) return orig(1);\n  } catch (e) {}\n  return orig(...args);\n});\nonSwitch(s => { on = s; });\nonPrefs(() => {});\nlog(\"No App Page Dots loaded\");\n"
+}

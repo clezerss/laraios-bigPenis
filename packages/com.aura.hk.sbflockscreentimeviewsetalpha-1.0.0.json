@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.hk.sbflockscreentimeviewsetalpha",
+ "name": "Hide Lock Time Alpha",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hook-based tweak: Hide Lock Time Alpha (SBFLockScreenTimeView setAlpha:). Lightweight setter hook.",
+ "section": "Lock Screen",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable Hide Lock Time Alpha",
+   "kind": "switch",
+   "default": false
+  }
+ ],
+ "script": "// Hide Lock Time Alpha - Hook-based tweak: Hide Lock Time Alpha (SBFLockScreenTimeView setAlpha:). Lightweight setter hook.\nlet on = true;\nhook(\"SBFLockScreenTimeView\", \"setAlpha:\", (self, orig, ...args) => {\n  try { if (on && !!pref(\"enabled\")) { return orig(0); } } catch (e) {}\n  return orig(...args);\n});\nonSwitch(s => { on = s; }); onPrefs(() => {});\nlog(\"Hide Lock Time Alpha loaded\");\n"
+}

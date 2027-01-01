@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.hook.hidefloatingdock",
+ "name": "Hide Floating Dock Hook",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Forces floating dock hidden via hook.",
+ "section": "Dock",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable Hide Floating Dock Hook",
+   "kind": "switch",
+   "default": false
+  }
+ ],
+ "script": "// Hide Floating Dock Hook - Forces floating dock hidden via hook.\nlet on = true;\nhook(\"SBFloatingDockView\", \"setHidden:\", (self, orig, ...args) => {\n  try {\n    if (on && !!pref(\"enabled\")) { return orig(1); }\n  } catch (e) {}\n  return orig(...args);\n});\nonSwitch(s => { on = s; });\nonPrefs(() => {});\nlog(\"Hide Floating Dock Hook loaded\");\n"
+}

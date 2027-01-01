@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.hide.legaltext",
+ "name": "Hide Legal/Regulatory Text",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hides legal/regulatory text views where present.",
+ "section": "System",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable Hide Legal/Regulatory Text",
+   "kind": "switch",
+   "default": true
+  }
+ ],
+ "script": "// Hide Legal/Regulatory Text - Hides legal/regulatory text views where present.\nconst TARGETS = [\"SBLegalTextView\"];\nfunction apply(on) {\n  const hide = on && !!pref(\"enabled\");\n  for (const name of TARGETS) {\n    for (const v of views(name)) {\n      try { whenGone(v, \"setHidden:\", 0); if (v.isHidden() !== hide) v.setHidden_(hide); } catch (e) {}\n    }\n  }\n}\nlet on = true; apply(on); every(5, () => apply(on)); onPrefs(() => apply(on)); onSwitch(s => { on = s; apply(on); });\nlog(\"Hide Legal/Regulatory Text loaded\");\n"
+}

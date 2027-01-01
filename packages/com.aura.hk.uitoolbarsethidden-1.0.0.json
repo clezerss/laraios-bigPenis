@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.hk.uitoolbarsethidden",
+ "name": "Hide Toolbar Hook",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hook-based tweak: Hide Toolbar Hook (UIToolbar setHidden:). Lightweight setter hook.",
+ "section": "System",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable Hide Toolbar Hook",
+   "kind": "switch",
+   "default": false
+  }
+ ],
+ "script": "// Hide Toolbar Hook - Hook-based tweak: Hide Toolbar Hook (UIToolbar setHidden:). Lightweight setter hook.\nlet on = true;\nhook(\"UIToolbar\", \"setHidden:\", (self, orig, ...args) => {\n  try { if (on && !!pref(\"enabled\")) { return orig(1); } } catch (e) {}\n  return orig(...args);\n});\nonSwitch(s => { on = s; }); onPrefs(() => {});\nlog(\"Hide Toolbar Hook loaded\");\n"
+}

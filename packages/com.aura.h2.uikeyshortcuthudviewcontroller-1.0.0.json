@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.h2.uikeyshortcuthudviewcontroller",
+ "name": "Hide Key Shortcut HUD View (Extra2)",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hides Key Shortcut HUD View (_UIKeyShortcutHUDViewController) when present. Safe no-op if absent.",
+ "section": "System",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable Hide Key Shortcut HUD View (Extra2)",
+   "kind": "switch",
+   "default": true
+  }
+ ],
+ "script": "// Hide Key Shortcut HUD View (Extra2)\nconst TARGETS=[\"_UIKeyShortcutHUDViewController\"];\nfunction apply(on){ const hide=on&&!!pref(\"enabled\"); for(const n of TARGETS){ for(const v of views(n)){ try{ whenGone(v,\"setHidden:\",0); if(v.isHidden()!==hide) v.setHidden_(hide); }catch(e){} } } }\nlet on=true; apply(on); every(5,()=>apply(on)); onPrefs(()=>apply(on)); onSwitch(s=>{on=s;apply(on);});\nlog(\"Hide Key Shortcut HUD View (Extra2) loaded\");\n"
+}

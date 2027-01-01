@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.hk.sbiconviewseticonimagealpha",
+ "name": "Hide Icon Image Alpha",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hook-based tweak: Hide Icon Image Alpha (SBIconView setIconImageAlpha:). Lightweight setter hook.",
+ "section": "Icons",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable Hide Icon Image Alpha",
+   "kind": "switch",
+   "default": false
+  }
+ ],
+ "script": "// Hide Icon Image Alpha - Hook-based tweak: Hide Icon Image Alpha (SBIconView setIconImageAlpha:). Lightweight setter hook.\nlet on = true;\nhook(\"SBIconView\", \"setIconImageAlpha:\", (self, orig, ...args) => {\n  try { if (on && !!pref(\"enabled\")) { return orig(0); } } catch (e) {}\n  return orig(...args);\n});\nonSwitch(s => { on = s; }); onPrefs(() => {});\nlog(\"Hide Icon Image Alpha loaded\");\n"
+}

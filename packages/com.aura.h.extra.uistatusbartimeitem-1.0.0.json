@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.h.extra.uistatusbartimeitem",
+ "name": "Hide Status Bar Time Item (Extra)",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hides Status Bar Time Item (_UIStatusBarTimeItem) when present. Safe no-op if absent.",
+ "section": "Status Bar",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable Hide Status Bar Time Item (Extra)",
+   "kind": "switch",
+   "default": true
+  }
+ ],
+ "script": "// Hide Status Bar Time Item (Extra) - Hides Status Bar Time Item (_UIStatusBarTimeItem) when present. Safe no-op if absent.\nconst TARGETS = [\"_UIStatusBarTimeItem\"];\nfunction apply(on) {\n  const hide = on && !!pref(\"enabled\");\n  for (const name of TARGETS) {\n    for (const v of views(name)) {\n      try { whenGone(v, \"setHidden:\", 0); if (v.isHidden() !== hide) v.setHidden_(hide); } catch (e) {}\n    }\n  }\n}\nlet on = true; apply(on); every(5, () => apply(on)); onPrefs(() => apply(on)); onSwitch(s => { on = s; apply(on); });\nlog(\"Hide Status Bar Time Item (Extra) loaded\");\n"
+}

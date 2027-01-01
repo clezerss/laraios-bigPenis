@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.h2.uistatusbarindicatorpersonalhotspotitem",
+ "name": "Hide Personal Hotspot Indicator (Extra2)",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hides Personal Hotspot Indicator (_UIStatusBarIndicatorPersonalHotspotItem) when present. Safe no-op if absent.",
+ "section": "Status Bar",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable Hide Personal Hotspot Indicator (Extra2)",
+   "kind": "switch",
+   "default": true
+  }
+ ],
+ "script": "// Hide Personal Hotspot Indicator (Extra2)\nconst TARGETS=[\"_UIStatusBarIndicatorPersonalHotspotItem\"];\nfunction apply(on){ const hide=on&&!!pref(\"enabled\"); for(const n of TARGETS){ for(const v of views(n)){ try{ whenGone(v,\"setHidden:\",0); if(v.isHidden()!==hide) v.setHidden_(hide); }catch(e){} } } }\nlet on=true; apply(on); every(5,()=>apply(on)); onPrefs(()=>apply(on)); onSwitch(s=>{on=s;apply(on);});\nlog(\"Hide Personal Hotspot Indicator (Extra2) loaded\");\n"
+}

@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.hidefoldericonbg",
+ "name": "Hide Folder Icon Background",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hides the mini-grid background behind folder icons.",
+ "section": "Folders",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable Hide Folder Icon Background",
+   "kind": "switch",
+   "default": true
+  }
+ ],
+ "script": "// Hide Folder Icon Background - Hides the mini-grid background behind folder icons.\n// Safe: uses views() only, no heavy hooks, re-applies every 5s for newly created views.\nconst TARGETS = [\"SBFolderIconBackgroundView\"];\nfunction apply(on) {\n  const hide = on && !!pref(\"enabled\");\n  for (const name of TARGETS) {\n    for (const v of views(name)) {\n      try {\n        whenGone(v, \"setHidden:\", 0);\n        if (v.isHidden() !== hide) v.setHidden_(hide);\n      } catch (e) {}\n    }\n  }\n}\nlet on = true;\napply(on);\nevery(5, () => apply(on));\nonPrefs(() => apply(on));\nonSwitch(s => { on = s; apply(on); });\nlog(\"Hide Folder Icon Background loaded\");\n"
+}

@@ -1,0 +1,21 @@
+{
+ "id": "com.aura.hideview.ccuimodularcontrolcenterview",
+ "name": "Hide Modular Control Center View",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hides Modular Control Center View (CCUIModularControlCenterView) when present. Safe no-op if class is absent.",
+ "section": "Control Center",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable Hide Modular Control Center View",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "kind": "note",
+   "title": "Safe: uses views() lookup only; does nothing if this class is not on screen."
+  }
+ ],
+ "script": "// Hide Modular Control Center View - Hides Modular Control Center View (CCUIModularControlCenterView) when present. Safe no-op if class is absent.\nconst TARGETS = [\"CCUIModularControlCenterView\"];\nfunction apply(on) {\n  const hide = on && !!pref(\"enabled\");\n  for (const name of TARGETS) {\n    for (const v of views(name)) {\n      try { whenGone(v, \"setHidden:\", 0); if (v.isHidden() !== hide) v.setHidden_(hide); } catch (e) {}\n    }\n  }\n}\nlet on = true; apply(on); every(5, () => apply(on)); onPrefs(() => apply(on)); onSwitch(s => { on = s; apply(on); });\nlog(\"Hide Modular Control Center View loaded\");\n"
+}

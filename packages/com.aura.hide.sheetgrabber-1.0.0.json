@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.hide.sheetgrabber",
+ "name": "Hide Sheet Grabber",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hides sheet presentation grabber.",
+ "section": "System",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable Hide Sheet Grabber",
+   "kind": "switch",
+   "default": true
+  }
+ ],
+ "script": "// Hide Sheet Grabber - Hides sheet presentation grabber.\nconst TARGETS = [\"_UISheetPresentationControllerGrabberView\"];\nfunction apply(on) {\n  const hide = on && !!pref(\"enabled\");\n  for (const name of TARGETS) {\n    for (const v of views(name)) {\n      try { whenGone(v, \"setHidden:\", 0); if (v.isHidden() !== hide) v.setHidden_(hide); } catch (e) {}\n    }\n  }\n}\nlet on = true; apply(on); every(5, () => apply(on)); onPrefs(() => apply(on)); onSwitch(s => { on = s; apply(on); });\nlog(\"Hide Sheet Grabber loaded\");\n"
+}

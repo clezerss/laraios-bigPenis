@@ -1,0 +1,21 @@
+{
+ "id": "com.aura.hideview.sbiconview",
+ "name": "Hide Icon View Container",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hides Icon View Container (SBIconView) when present. Safe no-op if class is absent.",
+ "section": "Icons",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable Hide Icon View Container",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "kind": "note",
+   "title": "Safe: uses views() lookup only; does nothing if this class is not on screen."
+  }
+ ],
+ "script": "// Hide Icon View Container - Hides Icon View Container (SBIconView) when present. Safe no-op if class is absent.\nconst TARGETS = [\"SBIconView\"];\nfunction apply(on) {\n  const hide = on && !!pref(\"enabled\");\n  for (const name of TARGETS) {\n    for (const v of views(name)) {\n      try { whenGone(v, \"setHidden:\", 0); if (v.isHidden() !== hide) v.setHidden_(hide); } catch (e) {}\n    }\n  }\n}\nlet on = true; apply(on); every(5, () => apply(on)); onPrefs(() => apply(on)); onSwitch(s => { on = s; apply(on); });\nlog(\"Hide Icon View Container loaded\");\n"
+}

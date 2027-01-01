@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.hk.mtlumadodgepillviewsethidden",
+ "name": "Hide Home Bar Extra Hook",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hook-based tweak: Hide Home Bar Extra Hook (MTLumaDodgePillView setHidden:). Lightweight setter hook.",
+ "section": "System",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable Hide Home Bar Extra Hook",
+   "kind": "switch",
+   "default": false
+  }
+ ],
+ "script": "// Hide Home Bar Extra Hook - Hook-based tweak: Hide Home Bar Extra Hook (MTLumaDodgePillView setHidden:). Lightweight setter hook.\nlet on = true;\nhook(\"MTLumaDodgePillView\", \"setHidden:\", (self, orig, ...args) => {\n  try { if (on && !!pref(\"enabled\")) { return orig(1); } } catch (e) {}\n  return orig(...args);\n});\nonSwitch(s => { on = s; }); onPrefs(() => {});\nlog(\"Hide Home Bar Extra Hook loaded\");\n"
+}

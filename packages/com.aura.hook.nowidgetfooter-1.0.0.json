@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.hook.nowidgetfooter",
+ "name": "No Widget Footer Hook",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hides widget footer via hook.",
+ "section": "Widgets",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable No Widget Footer Hook",
+   "kind": "switch",
+   "default": false
+  }
+ ],
+ "script": "// No Widget Footer Hook - Hides widget footer via hook.\nlet on = true;\nhook(\"SBHWidgetStackFooterView\", \"setHidden:\", (self, orig, ...args) => {\n  try {\n    if (on && !!pref(\"enabled\")) { return orig(1); }\n  } catch (e) {}\n  return orig(...args);\n});\nonSwitch(s => { on = s; });\nonPrefs(() => {});\nlog(\"No Widget Footer Hook loaded\");\n"
+}

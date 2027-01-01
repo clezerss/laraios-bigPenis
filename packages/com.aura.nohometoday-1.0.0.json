@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.nohometoday",
+ "name": "No Today View Gesture",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Disables the Today view / widgets page gesture on home screen (best-effort).",
+ "section": "Home Screen",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable No Today View Gesture",
+   "kind": "switch",
+   "default": false
+  }
+ ],
+ "script": "// No Today View Gesture - Disables the Today view / widgets page gesture on home screen (best-effort).\n// Lightweight hook: returns a constant when enabled. No per-frame work.\nlet on = true;\nhook(\"SBRootFolderView\", \"_shouldIgnoreOverscrollOnFirstPageForOrientation:\", (self, orig, ...args) => {\n  try {\n    if (on && !!pref(\"enabled\")) return 1;\n  } catch (e) {}\n  return orig(...args);\n});\nonSwitch(s => { on = s; });\nonPrefs(() => {});\nlog(\"No Today View Gesture loaded\");\n"
+}

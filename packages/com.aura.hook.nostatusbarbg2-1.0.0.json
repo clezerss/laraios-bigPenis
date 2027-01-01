@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.hook.nostatusbarbg2",
+ "name": "No Status Bar BG Hook 2",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Forces status bar background alpha to 0.",
+ "section": "Status Bar",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable No Status Bar BG Hook 2",
+   "kind": "switch",
+   "default": false
+  }
+ ],
+ "script": "// No Status Bar BG Hook 2 - Forces status bar background alpha to 0.\nlet on = true;\nhook(\"_UIStatusBarBackgroundView\", \"setAlpha:\", (self, orig, ...args) => {\n  try {\n    if (on && !!pref(\"enabled\")) { return orig(0); }\n  } catch (e) {}\n  return orig(...args);\n});\nonSwitch(s => { on = s; });\nonPrefs(() => {});\nlog(\"No Status Bar BG Hook 2 loaded\");\n"
+}

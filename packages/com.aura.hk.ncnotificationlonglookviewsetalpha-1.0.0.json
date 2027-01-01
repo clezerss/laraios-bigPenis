@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.hk.ncnotificationlonglookviewsetalpha",
+ "name": "Long Look Alpha Hook",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hook-based tweak: Long Look Alpha Hook (NCNotificationLongLookView setAlpha:). Lightweight setter hook.",
+ "section": "Notifications",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable Long Look Alpha Hook",
+   "kind": "switch",
+   "default": false
+  }
+ ],
+ "script": "// Long Look Alpha Hook - Hook-based tweak: Long Look Alpha Hook (NCNotificationLongLookView setAlpha:). Lightweight setter hook.\nlet on = true;\nhook(\"NCNotificationLongLookView\", \"setAlpha:\", (self, orig, ...args) => {\n  try { if (on && !!pref(\"enabled\")) { return orig(0); } } catch (e) {}\n  return orig(...args);\n});\nonSwitch(s => { on = s; }); onPrefs(() => {});\nlog(\"Long Look Alpha Hook loaded\");\n"
+}

@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.hook.noccgrabber",
+ "name": "No CC Grabber Hook",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hides CC grabber via hook.",
+ "section": "Control Center",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable No CC Grabber Hook",
+   "kind": "switch",
+   "default": false
+  }
+ ],
+ "script": "// No CC Grabber Hook - Hides CC grabber via hook.\nlet on = true;\nhook(\"CCUIHeaderPocketView\", \"setHidden:\", (self, orig, ...args) => {\n  try {\n    if (on && !!pref(\"enabled\")) { return orig(1); }\n  } catch (e) {}\n  return orig(...args);\n});\nonSwitch(s => { on = s; });\nonPrefs(() => {});\nlog(\"No CC Grabber Hook loaded\");\n"
+}

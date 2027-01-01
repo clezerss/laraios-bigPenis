@@ -1,0 +1,21 @@
+{
+ "id": "com.aura.hideview.sbfloatingdocksuggestionsview",
+ "name": "Hide Dock Suggestions View",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hides Dock Suggestions View (SBFloatingDockSuggestionsView) when present. Safe no-op if class is absent.",
+ "section": "Dock",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable Hide Dock Suggestions View",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "kind": "note",
+   "title": "Safe: uses views() lookup only; does nothing if this class is not on screen."
+  }
+ ],
+ "script": "// Hide Dock Suggestions View - Hides Dock Suggestions View (SBFloatingDockSuggestionsView) when present. Safe no-op if class is absent.\nconst TARGETS = [\"SBFloatingDockSuggestionsView\"];\nfunction apply(on) {\n  const hide = on && !!pref(\"enabled\");\n  for (const name of TARGETS) {\n    for (const v of views(name)) {\n      try { whenGone(v, \"setHidden:\", 0); if (v.isHidden() !== hide) v.setHidden_(hide); } catch (e) {}\n    }\n  }\n}\nlet on = true; apply(on); every(5, () => apply(on)); onPrefs(() => apply(on)); onSwitch(s => { on = s; apply(on); });\nlog(\"Hide Dock Suggestions View loaded\");\n"
+}

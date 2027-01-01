@@ -1,0 +1,21 @@
+{
+ "id": "com.aura.hideview.sbftouchpassthroughview",
+ "name": "Hide Touch Pass Through View",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hides Touch Pass Through View (SBFTouchPassThroughView) when present. Safe no-op if class is absent.",
+ "section": "System",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable Hide Touch Pass Through View",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "kind": "note",
+   "title": "Safe: uses views() lookup only; does nothing if this class is not on screen."
+  }
+ ],
+ "script": "// Hide Touch Pass Through View - Hides Touch Pass Through View (SBFTouchPassThroughView) when present. Safe no-op if class is absent.\nconst TARGETS = [\"SBFTouchPassThroughView\"];\nfunction apply(on) {\n  const hide = on && !!pref(\"enabled\");\n  for (const name of TARGETS) {\n    for (const v of views(name)) {\n      try { whenGone(v, \"setHidden:\", 0); if (v.isHidden() !== hide) v.setHidden_(hide); } catch (e) {}\n    }\n  }\n}\nlet on = true; apply(on); every(5, () => apply(on)); onPrefs(() => apply(on)); onSwitch(s => { on = s; apply(on); });\nlog(\"Hide Touch Pass Through View loaded\");\n"
+}

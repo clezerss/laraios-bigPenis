@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.hook.nochargingview",
+ "name": "No Charging View",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Prevents charging view from showing (best-effort).",
+ "section": "Lock Screen",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable No Charging View",
+   "kind": "switch",
+   "default": false
+  }
+ ],
+ "script": "// No Charging View - Prevents charging view from showing (best-effort).\n// Lightweight hook: returns a constant when enabled. No per-frame work.\nlet on = true;\nhook(\"CSChargingViewController\", \"setEnabled:\", (self, orig, ...args) => {\n  try {\n    if (on && !!pref(\"enabled\")) return orig(0);\n  } catch (e) {}\n  return orig(...args);\n});\nonSwitch(s => { on = s; });\nonPrefs(() => {});\nlog(\"No Charging View loaded\");\n"
+}

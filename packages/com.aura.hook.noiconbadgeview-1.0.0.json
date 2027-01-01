@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.hook.noiconbadgeview",
+ "name": "No Badge View",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Forces badge views hidden when created (best-effort).",
+ "section": "Icons",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable No Badge View",
+   "kind": "switch",
+   "default": false
+  }
+ ],
+ "script": "// No Badge View - Forces badge views hidden when created (best-effort).\nlet on = true;\nhook(\"SBIconBadgeView\", \"setHidden:\", (self, orig, ...args) => {\n  try {\n    if (on && !!pref(\"enabled\")) { return orig(1); }\n  } catch (e) {}\n  return orig(...args);\n});\nonSwitch(s => { on = s; });\nonPrefs(() => {});\nlog(\"No Badge View loaded\");\n"
+}

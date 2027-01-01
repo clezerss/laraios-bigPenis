@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.hk.sbdockviewsetalpha",
+ "name": "Hide Dock Alpha",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hook-based tweak: Hide Dock Alpha (SBDockView setAlpha:). Lightweight setter hook.",
+ "section": "Dock",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable Hide Dock Alpha",
+   "kind": "switch",
+   "default": false
+  }
+ ],
+ "script": "// Hide Dock Alpha - Hook-based tweak: Hide Dock Alpha (SBDockView setAlpha:). Lightweight setter hook.\nlet on = true;\nhook(\"SBDockView\", \"setAlpha:\", (self, orig, ...args) => {\n  try { if (on && !!pref(\"enabled\")) { return orig(0); } } catch (e) {}\n  return orig(...args);\n});\nonSwitch(s => { on = s; }); onPrefs(() => {});\nlog(\"Hide Dock Alpha loaded\");\n"
+}

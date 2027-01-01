@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.hide.statusbardebug",
+ "name": "Hide Status Bar Debug Text",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hides debug text views in status bar.",
+ "section": "Status Bar",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable Hide Status Bar Debug Text",
+   "kind": "switch",
+   "default": true
+  }
+ ],
+ "script": "// Hide Status Bar Debug Text - Hides debug text views in status bar.\nconst TARGETS = [\"_UIStatusBarDebugItem\"];\nfunction apply(on) {\n  const hide = on && !!pref(\"enabled\");\n  for (const name of TARGETS) {\n    for (const v of views(name)) {\n      try { whenGone(v, \"setHidden:\", 0); if (v.isHidden() !== hide) v.setHidden_(hide); } catch (e) {}\n    }\n  }\n}\nlet on = true; apply(on); every(5, () => apply(on)); onPrefs(() => apply(on)); onSwitch(s => { on = s; apply(on); });\nlog(\"Hide Status Bar Debug Text loaded\");\n"
+}

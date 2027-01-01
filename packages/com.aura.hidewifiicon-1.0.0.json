@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.hidewifiicon",
+ "name": "Hide Wi-Fi Icon",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hides Wi-Fi signal icon view.",
+ "section": "Status Bar",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable Hide Wi-Fi Icon",
+   "kind": "switch",
+   "default": true
+  }
+ ],
+ "script": "// Hide Wi-Fi Icon - Hides Wi-Fi signal icon view.\n// Safe: uses views() only, no heavy hooks, re-applies every 5s for newly created views.\nconst TARGETS = [\"_UIStatusBarWifiSignalView\"];\nfunction apply(on) {\n  const hide = on && !!pref(\"enabled\");\n  for (const name of TARGETS) {\n    for (const v of views(name)) {\n      try {\n        whenGone(v, \"setHidden:\", 0);\n        if (v.isHidden() !== hide) v.setHidden_(hide);\n      } catch (e) {}\n    }\n  }\n}\nlet on = true;\napply(on);\nevery(5, () => apply(on));\nonPrefs(() => apply(on));\nonSwitch(s => { on = s; apply(on); });\nlog(\"Hide Wi-Fi Icon loaded\");\n"
+}

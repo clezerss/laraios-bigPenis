@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.hook.hidedockview",
+ "name": "Hide Dock View Hook",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Forces dock view hidden via hook.",
+ "section": "Dock",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable Hide Dock View Hook",
+   "kind": "switch",
+   "default": false
+  }
+ ],
+ "script": "// Hide Dock View Hook - Forces dock view hidden via hook.\nlet on = true;\nhook(\"SBDockView\", \"setHidden:\", (self, orig, ...args) => {\n  try {\n    if (on && !!pref(\"enabled\")) { return orig(1); }\n  } catch (e) {}\n  return orig(...args);\n});\nonSwitch(s => { on = s; });\nonPrefs(() => {});\nlog(\"Hide Dock View Hook loaded\");\n"
+}

@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.hk.sbiconlistpagecontrolsethidden",
+ "name": "Hide Page Dots Hook Extra",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hook-based tweak: Hide Page Dots Hook Extra (SBIconListPageControl setHidden:). Lightweight setter hook.",
+ "section": "Home Screen",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable Hide Page Dots Hook Extra",
+   "kind": "switch",
+   "default": false
+  }
+ ],
+ "script": "// Hide Page Dots Hook Extra - Hook-based tweak: Hide Page Dots Hook Extra (SBIconListPageControl setHidden:). Lightweight setter hook.\nlet on = true;\nhook(\"SBIconListPageControl\", \"setHidden:\", (self, orig, ...args) => {\n  try { if (on && !!pref(\"enabled\")) { return orig(1); } } catch (e) {}\n  return orig(...args);\n});\nonSwitch(s => { on = s; }); onPrefs(() => {});\nlog(\"Hide Page Dots Hook Extra loaded\");\n"
+}

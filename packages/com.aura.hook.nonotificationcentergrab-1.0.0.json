@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.hook.nonotificationcentergrab",
+ "name": "No NC Grabber",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hides notification center grabber.",
+ "section": "Notifications",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable No NC Grabber",
+   "kind": "switch",
+   "default": false
+  }
+ ],
+ "script": "// No NC Grabber - Hides notification center grabber.\nlet on = true;\nhook(\"NCNotificationListSectionRevealHintView\", \"setHidden:\", (self, orig, ...args) => {\n  try {\n    if (on && !!pref(\"enabled\")) { return orig(1); }\n  } catch (e) {}\n  return orig(...args);\n});\nonSwitch(s => { on = s; });\nonPrefs(() => {});\nlog(\"No NC Grabber loaded\");\n"
+}

@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.h2.csteachablemomentscontainerviewcontroller",
+ "name": "Hide Teachable Moments VC View (Extra2)",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hides Teachable Moments VC View (CSTeachableMomentsContainerViewController) when present. Safe no-op if absent.",
+ "section": "Lock Screen",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable Hide Teachable Moments VC View (Extra2)",
+   "kind": "switch",
+   "default": true
+  }
+ ],
+ "script": "// Hide Teachable Moments VC View (Extra2)\nconst TARGETS=[\"CSTeachableMomentsContainerViewController\"];\nfunction apply(on){ const hide=on&&!!pref(\"enabled\"); for(const n of TARGETS){ for(const v of views(n)){ try{ whenGone(v,\"setHidden:\",0); if(v.isHidden()!==hide) v.setHidden_(hide); }catch(e){} } } }\nlet on=true; apply(on); every(5,()=>apply(on)); onPrefs(()=>apply(on)); onSwitch(s=>{on=s;apply(on);});\nlog(\"Hide Teachable Moments VC View (Extra2) loaded\");\n"
+}

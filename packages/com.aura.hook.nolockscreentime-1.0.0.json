@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.hook.nolockscreentime",
+ "name": "No Lock Screen Time Hook",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hides lock screen time via hook.",
+ "section": "Lock Screen",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable No Lock Screen Time Hook",
+   "kind": "switch",
+   "default": false
+  }
+ ],
+ "script": "// No Lock Screen Time Hook - Hides lock screen time via hook.\nlet on = true;\nhook(\"SBFLockScreenTimeView\", \"setHidden:\", (self, orig, ...args) => {\n  try {\n    if (on && !!pref(\"enabled\")) { return orig(1); }\n  } catch (e) {}\n  return orig(...args);\n});\nonSwitch(s => { on = s; });\nonPrefs(() => {});\nlog(\"No Lock Screen Time Hook loaded\");\n"
+}

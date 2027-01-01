@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.hook.nolockscreendate",
+ "name": "No Lock Screen Date Hook",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hides lock screen date via hook.",
+ "section": "Lock Screen",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable No Lock Screen Date Hook",
+   "kind": "switch",
+   "default": false
+  }
+ ],
+ "script": "// No Lock Screen Date Hook - Hides lock screen date via hook.\nlet on = true;\nhook(\"SBFLockScreenDateSubtitleView\", \"setHidden:\", (self, orig, ...args) => {\n  try {\n    if (on && !!pref(\"enabled\")) { return orig(1); }\n  } catch (e) {}\n  return orig(...args);\n});\nonSwitch(s => { on = s; });\nonPrefs(() => {});\nlog(\"No Lock Screen Date Hook loaded\");\n"
+}

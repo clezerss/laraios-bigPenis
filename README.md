@@ -32,9 +32,16 @@
 
 ## Как установить source в jinsb
 
-1. Собери source в формат `repo.json` (или хости папку как есть через GitHub Pages).
-2. В jinsb открой вкладку **Sources** и добавь URL на `repo.json` (или корень опубликованного source).
+1. В jinsb открой вкладку **Sources**.
+2. Добавь URL на `repo.json`:
+
+```
+https://raw.githubusercontent.com/clezerss/laraios-bigPenis/master/repo.json
+```
+
 3. Установи нужные твики, включи их и нажми **Inject**.
+
+> Важно: jinsb нужен именно **собранный** `repo.json` (а не `source.json` шаблона). В этом репо он уже лежит в корне, вместе с папкой `packages/`.
 
 ### Сборка source (локально)
 

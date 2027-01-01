@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.hide.bannericonbg",
+ "name": "Hide Banner Icon Background",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hides notification banner icon background platter.",
+ "section": "Notifications",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable Hide Banner Icon Background",
+   "kind": "switch",
+   "default": true
+  }
+ ],
+ "script": "// Hide Banner Icon Background - Hides notification banner icon background platter.\nconst TARGETS = [\"NCNotificationIconContainerView\"];\nfunction apply(on) {\n  const hide = on && !!pref(\"enabled\");\n  for (const name of TARGETS) {\n    for (const v of views(name)) {\n      try { whenGone(v, \"setHidden:\", 0); if (v.isHidden() !== hide) v.setHidden_(hide); } catch (e) {}\n    }\n  }\n}\nlet on = true; apply(on); every(5, () => apply(on)); onPrefs(() => apply(on)); onSwitch(s => { on = s; apply(on); });\nlog(\"Hide Banner Icon Background loaded\");\n"
+}

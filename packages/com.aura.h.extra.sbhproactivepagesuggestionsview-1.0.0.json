@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.h.extra.sbhproactivepagesuggestionsview",
+ "name": "Hide Proactive Suggestions View (Extra)",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hides Proactive Suggestions View (SBHProactivePageSuggestionsView) when present. Safe no-op if absent.",
+ "section": "Home Screen",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable Hide Proactive Suggestions View (Extra)",
+   "kind": "switch",
+   "default": true
+  }
+ ],
+ "script": "// Hide Proactive Suggestions View (Extra) - Hides Proactive Suggestions View (SBHProactivePageSuggestionsView) when present. Safe no-op if absent.\nconst TARGETS = [\"SBHProactivePageSuggestionsView\"];\nfunction apply(on) {\n  const hide = on && !!pref(\"enabled\");\n  for (const name of TARGETS) {\n    for (const v of views(name)) {\n      try { whenGone(v, \"setHidden:\", 0); if (v.isHidden() !== hide) v.setHidden_(hide); } catch (e) {}\n    }\n  }\n}\nlet on = true; apply(on); every(5, () => apply(on)); onPrefs(() => apply(on)); onSwitch(s => { on = s; apply(on); });\nlog(\"Hide Proactive Suggestions View (Extra) loaded\");\n"
+}

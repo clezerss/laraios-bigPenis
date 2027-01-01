@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.hook.noclosebox",
+ "name": "No Icon Close Box",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hides close boxes during editing via hook.",
+ "section": "Icons",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable No Icon Close Box",
+   "kind": "switch",
+   "default": false
+  }
+ ],
+ "script": "// No Icon Close Box - Hides close boxes during editing via hook.\n// Lightweight hook: returns a constant when enabled. No per-frame work.\nlet on = true;\nhook(\"SBIconView\", \"setCloseBoxVisible:\", (self, orig, ...args) => {\n  try {\n    if (on && !!pref(\"enabled\")) return orig(0);\n  } catch (e) {}\n  return orig(...args);\n});\nonSwitch(s => { on = s; });\nonPrefs(() => {});\nlog(\"No Icon Close Box loaded\");\n"
+}

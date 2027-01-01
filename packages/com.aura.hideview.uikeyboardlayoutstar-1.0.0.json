@@ -1,0 +1,21 @@
+{
+ "id": "com.aura.hideview.uikeyboardlayoutstar",
+ "name": "Hide Keyboard Layout",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hides Keyboard Layout (UIKeyboardLayoutStar) when present. Safe no-op if class is absent.",
+ "section": "Keyboard",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable Hide Keyboard Layout",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "kind": "note",
+   "title": "Safe: uses views() lookup only; does nothing if this class is not on screen."
+  }
+ ],
+ "script": "// Hide Keyboard Layout - Hides Keyboard Layout (UIKeyboardLayoutStar) when present. Safe no-op if class is absent.\nconst TARGETS = [\"UIKeyboardLayoutStar\"];\nfunction apply(on) {\n  const hide = on && !!pref(\"enabled\");\n  for (const name of TARGETS) {\n    for (const v of views(name)) {\n      try { whenGone(v, \"setHidden:\", 0); if (v.isHidden() !== hide) v.setHidden_(hide); } catch (e) {}\n    }\n  }\n}\nlet on = true; apply(on); every(5, () => apply(on)); onPrefs(() => apply(on)); onSwitch(s => { on = s; apply(on); });\nlog(\"Hide Keyboard Layout loaded\");\n"
+}

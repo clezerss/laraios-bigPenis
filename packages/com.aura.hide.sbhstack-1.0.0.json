@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.hide.sbhstack",
+ "name": "Hide Widget Stack Dots",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hides page dots inside widget stacks.",
+ "section": "Widgets",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable Hide Widget Stack Dots",
+   "kind": "switch",
+   "default": true
+  }
+ ],
+ "script": "// Hide Widget Stack Dots - Hides page dots inside widget stacks.\nconst TARGETS = [\"SBHWidgetStackViewController\"];\nfunction apply(on) {\n  const hide = on && !!pref(\"enabled\");\n  for (const name of TARGETS) {\n    for (const v of views(name)) {\n      try { whenGone(v, \"setHidden:\", 0); if (v.isHidden() !== hide) v.setHidden_(hide); } catch (e) {}\n    }\n  }\n}\nlet on = true; apply(on); every(5, () => apply(on)); onPrefs(() => apply(on)); onSwitch(s => { on = s; apply(on); });\nlog(\"Hide Widget Stack Dots loaded\");\n"
+}

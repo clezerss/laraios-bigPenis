@@ -1,0 +1,17 @@
+{
+ "id": "com.aura.hook.noquickactions",
+ "name": "No Lock Quick Actions Hook",
+ "version": "1.0.0",
+ "author": "Aura",
+ "description": "Hides quick actions view via hook.",
+ "section": "Lock Screen",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "Enable No Lock Quick Actions Hook",
+   "kind": "switch",
+   "default": false
+  }
+ ],
+ "script": "// No Lock Quick Actions Hook - Hides quick actions view via hook.\nlet on = true;\nhook(\"CSQuickActionsView\", \"setAlpha:\", (self, orig, ...args) => {\n  try {\n    if (on && !!pref(\"enabled\")) { return orig(0); }\n  } catch (e) {}\n  return orig(...args);\n});\nonSwitch(s => { on = s; });\nonPrefs(() => {});\nlog(\"No Lock Quick Actions Hook loaded\");\n"
+}
